@@ -1,6 +1,40 @@
 {
-  "rewrites": [{ "source": "/", "destination": "/app.html" }],
-  "headers": [{ "source": "/app.html", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }],
-  "functions": { "api/brief.js": { "maxDuration": 300 }, "api/scan.js": { "maxDuration": 120 } },
-  "crons": [{ "path": "/api/brief?run=1", "schedule": "40 15 * * *" }]
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/app.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/app.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/brief.js": {
+      "maxDuration": 300
+    },
+    "api/scan.js": {
+      "maxDuration": 120
+    },
+    "api/record.js": {
+      "maxDuration": 120
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/brief?run=1",
+      "schedule": "40 15 * * *"
+    },
+    {
+      "path": "/api/record?grade=1",
+      "schedule": "10 11 * * *"
+    }
+  ]
 }

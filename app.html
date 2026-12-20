@@ -75,6 +75,22 @@ ul.risks { margin: 0; padding-left: 18px; color: var(--ink-2); }
 .foot { color: var(--ink-3); font-size: 12.5px; margin-top: 24px; }
 .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .loading { color: var(--ink-3); padding: 40px 0; text-align: center; }
+.tabs { display: inline-flex; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.tabs button { border: 0; background: transparent; border-radius: 999px; padding: 5px 14px; color: var(--ink-3); }
+.tabs button.on { background: var(--surface-3); color: var(--ink); }
+.luck { margin-top: 14px; color: var(--ink-2); font-size: 14px; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: 220px; overflow: visible; }
+.chart .tip { position: absolute; pointer-events: none; background: var(--surface-3); border: 1px solid var(--line-2); border-radius: var(--r-sm); padding: 6px 9px; font-size: 12.5px; white-space: nowrap; transform: translate(-50%, -110%); display: none; }
+table.t { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+table.t th { text-align: left; color: var(--ink-3); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+table.t td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.t td.r, table.t th.r { text-align: right; }
+.tscroll { overflow-x: auto; overflow-y: hidden; }
+.res-won { color: var(--pos); font-weight: 600; } .res-lost { color: var(--neg); font-weight: 600; } .res-push, .res-void { color: var(--ink-3); font-weight: 600; }
+.settle { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; margin-top: 6px; }
+.settle button { padding: 3px 8px; font-size: 12px; }
+.settle input { width: 70px; padding: 3px 6px; font-size: 12.5px; }
 @media (max-width: 600px) { .headline { font-size: 19px; } .play { grid-template-columns: 1fr; } .play .stake { text-align: left; } }
 </style>
 </head>
@@ -82,6 +98,7 @@ ul.risks { margin: 0; padding-left: 18px; color: var(--ink-2); }
 <main>
   <header>
     <div class="brand">J<span>A</span>RVIS</div>
+    <div class="tabs"><button id="tab-brief" class="on">Brief</button><button id="tab-record">Record</button></div>
     <div class="date" id="date"></div>
     <span id="lock"></span>
     <div class="spacer"></div>
@@ -207,7 +224,7 @@ async function init() {
   catch (e) { $('#out').innerHTML = `<div class="card"><p class="headline">Couldn't load the brief.</p><p class="summary">${esc(e.message)}</p></div>`; }
 }
 
-$('#bankroll').addEventListener('change', e => { const v = Number(e.target.value); if (v > 0) localStorage.setItem('jarvis.bankroll', v); else localStorage.removeItem('jarvis.bankroll'); if (current) render(current); });
+$('#bankroll').addEventListener('change', e => { const v = Number(e.target.value); if (v > 0) localStorage.setItem('jarvis.bankroll', v); else localStorage.removeItem('jarvis.bankroll'); if ($('#tab-record').classList.contains('on')) { if (recordData) renderRecord(recordData); } else if (current) render(current); });
 
 $('#run').addEventListener('click', async () => {
   let key = localStorage.getItem('jarvis.key');
@@ -225,7 +242,116 @@ $('#board').addEventListener('click', async () => {
   finally { btn.disabled = false; btn.textContent = 'Live numbers'; }
 });
 
-init();
+// ---------- Record ----------
+const units = f => f == null ? '—' : `${f >= 0 ? '+' : '−'}${Math.abs(f * 100).toFixed(2)}u`;
+const signedMoney = f => `${f >= 0 ? '+' : '−'}${money(Math.abs(f))}`;
+let recordData = null;
+
+function lineChart(curve) {
+  if (curve.length < 2) return '<p class="empty">The chart starts once two days have settled bets.</p>';
+  // Drawn at the container's real width so text and line keep their proportions on any screen.
+  const W = Math.max(280, Math.round(($('#out').clientWidth || 1000) - 40)), H = 220, L = 44, R = 12, T = 12, B = 26;
+  const ys = curve.map(c => c.total * 100), lo = Math.min(0, ...ys), hi = Math.max(0, ...ys), pad = (hi - lo) * 0.1 || 1;
+  const y0 = lo - pad, y1 = hi + pad;
+  const X = i => L + (i / (curve.length - 1)) * (W - L - R), Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
+  const ticks = [y0 + pad, (y0 + y1) / 2, y1 - pad].map(v => Math.round(v * 10) / 10);
+  const grid = ticks.map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" fill="var(--ink-3)" font-size="12">${v > 0 ? '+' : ''}${v}u</text>`).join('');
+  const zero = `<line x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line-2)" stroke-dasharray="4 4"/>`;
+  const path = ys.map((v, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join('');
+  const first = curve[0].date.slice(5), last = curve[curve.length - 1].date.slice(5);
+  return `<div class="chart" id="rc"><svg viewBox="0 0 ${W} ${H}" data-w="${W}" role="img" aria-label="Running profit in units by day">
+    ${grid}${zero}<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+    <line id="rc-x" y1="${T}" y2="${H - B}" stroke="var(--ink-3)" stroke-width="1" vector-effect="non-scaling-stroke" visibility="hidden"/>
+    <circle id="rc-d" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>
+    <text x="${L}" y="${H - 6}" fill="var(--ink-3)" font-size="12">${first}</text><text x="${W - R}" y="${H - 6}" text-anchor="end" fill="var(--ink-3)" font-size="12">${last}</text>
+    <rect x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent" id="rc-hit"/></svg><div class="tip" id="rc-tip"></div></div>`;
+}
+
+function wireChart(curve) {
+  const hit = document.getElementById('rc-hit'); if (!hit) return;
+  const svg = hit.ownerSVGElement, tip = document.getElementById('rc-tip'), x = document.getElementById('rc-x'), d = document.getElementById('rc-d');
+  const W = Number(svg.dataset.w), L = 44, R = 12;
+  const pts = [...svg.querySelector('path').getAttribute('d').matchAll(/[ML]([\d.]+),([\d.]+)/g)].map(m => [Number(m[1]), Number(m[2])]);
+  const move = e => {
+    const box = svg.getBoundingClientRect(), vx = ((e.clientX - box.left) / box.width) * W;
+    const i = Math.max(0, Math.min(curve.length - 1, Math.round(((vx - L) / (W - L - R)) * (curve.length - 1))));
+    const [px, py] = pts[i];
+    x.setAttribute('x1', px); x.setAttribute('x2', px); x.setAttribute('visibility', 'visible');
+    d.setAttribute('cx', px); d.setAttribute('cy', py); d.setAttribute('visibility', 'visible');
+    tip.style.display = 'block'; tip.style.left = `${(px / W) * box.width}px`; tip.style.top = `${(py / 220) * box.height}px`;
+    tip.innerHTML = `<b>${esc(curve[i].date)}</b><br>Day ${units(curve[i].day)} · Total ${units(curve[i].total)}`;
+  };
+  hit.addEventListener('pointermove', move);
+  hit.addEventListener('pointerleave', () => { tip.style.display = 'none'; x.setAttribute('visibility', 'hidden'); d.setAttribute('visibility', 'hidden'); });
+}
+
+function groupTable(rows, label) {
+  if (!rows.length) return '';
+  return `<div class="sub">${label}</div><div class="tscroll"><table class="t"><tr><th>${label === 'By sport' ? 'Sport' : 'Conviction'}</th><th class="r">Bets</th><th class="r">W-L</th><th class="r">Hit rate</th><th class="r">Believed</th><th class="r">Profit</th><th class="r">ROI</th></tr>
+    ${rows.map(g => `<tr><td>${esc(g.key)}</td><td class="r">${g.settled}</td><td class="r">${g.won}-${g.lost}</td><td class="r">${pct(g.hitRate)}</td><td class="r">${pct(g.believed)}</td><td class="r">${units(g.pnl)}</td><td class="r">${g.roi == null ? '—' : sgnPct(g.roi)}</td></tr>`).join('')}</table></div>`;
+}
+
+function entryRow(e) {
+  const cls = { bet: 'Bet', check: 'Price check', lean: 'Lean' }[e.cls];
+  const res = e.result ? `<span class="res-${e.result}">${e.result[0].toUpperCase() + e.result.slice(1)}</span>${e.settledBy === 'manual' ? ' <span class="s">(by hand)</span>' : ''}` : '<span class="s">Open</span>';
+  const price = e.priceTaken ? `${esc(decToAm(e.priceTaken))} taken` : e.bookDec ? esc(decToAm(e.bookDec)) : e.minDec ? `need ${esc(decToAm(e.minDec))}` : '—';
+  const pl = e.cls === 'bet' && e.result ? units(e.result === 'won' ? e.stake * ((e.priceTaken || e.bookDec) - 1) : e.result === 'lost' ? -e.stake : 0) : '';
+  return `<tr><td>${esc(e.date.slice(5))}</td><td><div>${esc(e.title)}</div><div class="s">${esc(e.sport)} · ${cls}${e.detail ? ' · ' + esc(e.detail) : ''}</div>
+    ${e.cls === 'bet' && (!e.result || e.settledBy === 'manual') ? `<div class="settle" data-date="${esc(e.date)}" data-id="${esc(e.id)}">${['won', 'lost', 'push', 'void'].map(r => `<button data-r="${r}">${r[0].toUpperCase() + r.slice(1)}</button>`).join('')}<input placeholder="price" title="The price you actually got, like -110 or +250"></div>` : ''}</td>
+    <td class="r">${e.cls === 'bet' ? `${(e.stake * 100).toFixed(2)}%` : ''}</td><td class="r">${price}</td><td class="r">${res}</td><td class="r">${pl}</td></tr>`;
+}
+const decToAm = d => d >= 2 ? `+${Math.round((d - 1) * 100)}` : `-${Math.round(100 / (d - 1))}`;
+
+function renderRecord(data) {
+  recordData = data;
+  $('#lock').innerHTML = ''; $('#date').textContent = '';
+  if (!data.connected) { $('#out').innerHTML = `<div class="card"><p class="headline">No record yet.</p><p class="summary">${esc(data.note || data.error || '')}</p></div>`; return; }
+  const r = data.record, b = r.bets, br = bankroll() || 1000;
+  const luck = b.settled ? (b.pnl < b.luck.low ? 'below the range luck alone would give: worth a hard look at the models.' : b.pnl > b.luck.high ? 'above the range luck alone would give: a good sign, though one hot run can do it.' : 'inside the range luck alone would give, so too early to call it skill or bad luck either way.') : '';
+  const open = (data.entries || []).filter(e => e.cls === 'bet' && !e.result);
+  $('#out').innerHTML = `
+  <section class="card"><h2>Jarvis's record</h2>
+    <div class="kpis">
+      <div class="kpi"><div class="v">${units(b.pnl)}</div><div class="l">Profit · ${signedMoney(b.pnl * br)} at ${money(br)}</div></div>
+      <div class="kpi"><div class="v">${b.won}-${b.lost}${b.push ? '-' + b.push : ''}</div><div class="l">Won-lost${b.push ? '-push' : ''} · ${b.settled} settled</div></div>
+      <div class="kpi"><div class="v">${b.roi == null ? '—' : sgnPct(b.roi)}</div><div class="l">Return on money staked</div></div>
+      <div class="kpi"><div class="v">${pct(b.hitRate)}</div><div class="l">Hit rate · believed ${pct(b.believed)}</div></div>
+    </div>
+    ${b.settled ? `<p class="luck">Jarvis expected ${units(b.expected)} from these bets; luck alone puts the result anywhere from ${units(b.luck.low)} to ${units(b.luck.high)}. The actual ${units(b.pnl)} is ${luck}</p>` : '<p class="luck">No settled bets yet. The record fills in as locked briefs are graded each morning.</p>'}
+    ${b.needsSettling ? `<p class="luck"><span class="pill warn">${b.needsSettling} to settle</span> finished but can't be graded automatically: mark them below.</p>` : ''}
+    <p class="s" style="color:var(--ink-3);font-size:12.5px;margin:10px 0 0">1u = 1% of bankroll. ${b.pending ? `${b.pending} bet${b.pending > 1 ? 's' : ''} still to play.` : ''}</p>
+  </section>
+  <section class="card"><h2>Running profit</h2>${lineChart(r.curve)}${groupTable(r.bySport, 'By sport')}${groupTable(r.byConviction, 'By analyst conviction')}</section>
+  <section class="card"><h2>The plays Jarvis didn't stake</h2>
+    <p class="summary" style="font-size:14px">Price checks: ${r.checks.won}-${r.checks.lost}, hit ${pct(r.checks.hitRate)} vs ${pct(r.checks.believed)} believed${r.checks.paperN ? `; at the minimum prices Jarvis asked for they'd be ${r.checks.paperUnits >= 0 ? '+' : '−'}${Math.abs(r.checks.paperUnits).toFixed(2)} units on ${r.checks.paperN} one-unit bets (hypothetical)` : ''}.<br>
+    Watchlist leans: ${r.leans.won}-${r.leans.lost}, hit ${pct(r.leans.hitRate)} vs ${pct(r.leans.believed)} believed.</p></section>
+  <section class="card"><h2>Every play</h2><div class="tscroll"><table class="t"><tr><th>Day</th><th>Play</th><th class="r">Stake</th><th class="r">Price</th><th class="r">Result</th><th class="r">Profit</th></tr>
+    ${(data.entries || []).map(entryRow).join('') || '<tr><td colspan="6" class="empty">Nothing yet.</td></tr>'}</table></div></section>`;
+  wireChart(r.curve);
+}
+
+async function settleClick(e) {
+  const btn = e.target.closest('.settle button'); if (!btn) return;
+  const box = btn.closest('.settle'), price = box.querySelector('input')?.value.trim() || null;
+  let key = localStorage.getItem('jarvis.key');
+  if (!key) { key = prompt('Jarvis key (JARVIS_KEY in Vercel):'); if (!key) return; localStorage.setItem('jarvis.key', key); }
+  btn.disabled = true;
+  try { renderRecord(await load('/api/record', { method: 'POST', headers: { 'content-type': 'application/json', 'x-jarvis-key': key }, body: JSON.stringify({ date: box.dataset.date, id: box.dataset.id, result: btn.dataset.r, price }) })); }
+  catch (err) { if (/key/i.test(err.message)) localStorage.removeItem('jarvis.key'); alert(err.message); btn.disabled = false; }
+}
+$('#out').addEventListener('click', settleClick);
+
+function setTab(t) {
+  $('#tab-brief').classList.toggle('on', t === 'brief'); $('#tab-record').classList.toggle('on', t === 'record');
+  $('#run').style.display = $('#board').style.display = t === 'brief' ? '' : 'none';
+  if (t === 'record') { $('#out').innerHTML = '<div class="loading">Loading the record…</div>'; load('/api/record').then(renderRecord).catch(e => { $('#out').innerHTML = `<div class="card"><p class="headline">Couldn't load the record.</p><p class="summary">${esc(e.message)}</p></div>`; }); }
+  else if (current) render(current); else init();
+  history.replaceState(null, '', t === 'record' ? '#record' : location.pathname + location.search);
+}
+$('#tab-brief').addEventListener('click', () => setTab('brief'));
+$('#tab-record').addEventListener('click', () => setTab('record'));
+
+if (location.hash === '#record') setTab('record'); else init();
 </script>
 </body>
 </html>

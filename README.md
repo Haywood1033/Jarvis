@@ -18,6 +18,17 @@ full.
    and may veto any bet. It can't add bets or raise stakes.
 6. **Lock.** The day's brief is saved once and never changes.
 
+## The record
+
+Every morning (11:10 UTC) Jarvis grades the plays on its locked briefs: NHL from the NHL's box
+scores, UFC from ufcprob, college and NFL moneylines from final scores, MLB home runs from
+hrprob. Golf, NASCAR and NFL yardage plays wait on the Record tab for you to mark won / lost /
+push / void. Type the price you actually got next to any bet and the profit uses it.
+
+The Record tab shows profit in units (1u = 1% of bankroll), won-lost, return on money staked,
+hit rate against the chance Jarvis believed, and whether the result is outside the range luck
+alone would give. Briefs that were never locked (no database) can't be graded.
+
 ## Setup (Vercel)
 
 New Vercel project from this repo, then these environment variables:

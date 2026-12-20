@@ -4,7 +4,7 @@
   "private": true,
   "description": "Daily brief across the prob apps: scans every sport, prices every play, sizes stakes, and writes the reasoning and an executive summary.",
   "scripts": {
-    "test": "node --test tests/*.test.js",
+    "test": "node --test --test-force-exit tests/*.test.js",
     "fixtures": "node scripts/capture-fixtures.js .."
   },
   "dependencies": {

@@ -19,8 +19,21 @@ design kit as the siblings.
   adaptive thinking with a summarized trace). It may veto a bet; it can't add one or change a
   stake. Unknown ids are dropped (`applyVerdicts`).
 - `lib/brief.js`: scan → rank → analyst → write-once lock (`jarvis_briefs`).
+- `lib/grade.js`: settles one play from real results via its `ref` (set by each adapter): NHL
+  from the NHL API box score (goal, 2+ goals, shots, saves, moneyline, puck line, total; a
+  scratched player or a backup goalie who never played is void), UFC from ufcprob's own
+  won/lost, CFB and NFL moneylines from the apps' final scores (a tie is a push), MLB from
+  hrprob's graded history. Everything else (golf, NASCAR, NFL yardage, NHL first goal and period
+  bets) returns `manual` and waits for a hand settle.
+- `lib/record.js`: the record, built only from locked briefs: staked bets (P&L at the price taken,
+  else the brief's), price checks (hit rate, hypothetical return at the minimum price) and leans
+  (hit rate). Results live in `jarvis_results`; a hand settle is never overwritten by the grader,
+  and recording only the price taken leaves the result to the grader. The "luck band" is the
+  expected profit ± 2 SD at the believed chances.
 - `api/brief.js` (saved brief; `?run=1` with the key builds; the cron builds daily at 15:40 UTC),
-  `api/scan.js` (numbers only, no analyst, free). `app.html` is the whole page.
+  `api/scan.js` (numbers only, no analyst, free), `api/record.js` (the record; `?grade=1` with
+  the key or the 11:10 UTC cron grades; POST with the key settles by hand / records the price
+  taken). `app.html` is the whole page (Brief and Record tabs).
 - `tests/fixtures/`: responses captured from each sibling's real route handlers over its own
   synthetic test world (`npm run fixtures` with the sibling repos next to this one).
 
@@ -35,7 +48,10 @@ design kit as the siblings.
 
 ## Open items
 
-- Grading Jarvis's own record (each locked bet against the result) isn't built yet.
+- Auto-grading for golf, NASCAR and NFL yardage isn't built (hand settle for now); NFL yardage
+  could read ESPN's box score.
+- Jarvis's own record doesn't feed back into the trust weights yet: once a sport has a few
+  hundred settled bets, compare its hit rate with the believed chance before changing anything.
 - The MLB board only exists after someone opens hrprob that day (it computes in the browser);
   the 15:40 UTC cron runs before hrprob's ~1pm ET save, so MLB days need a later run.
 - NFL anytime TD and every model-only market have no price in the feeds: real EV there needs a
@@ -43,7 +59,8 @@ design kit as the siblings.
 
 ## How to work in this repo
 
-- **Commands:** `npm test` (offline). After editing `app.html`, extract its `<script>` block and
+- **Commands:** `npm test` (offline). With `TEST_DATABASE_URL` set to a throwaway Postgres, the
+  record test also runs the lock → grade → hand-settle path through the database. After editing `app.html`, extract its `<script>` block and
   run `node --check` on it.
 - **Deploy:** Vercel deploys `main`; no build step.
 - **Secrets:** API key, database URL, `JARVIS_KEY`, `CRON_SECRET` live in Vercel's environment

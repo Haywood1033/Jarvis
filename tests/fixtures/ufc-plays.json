@@ -1,0 +1,1146 @@
+{
+ "event": {
+  "id": "657542",
+  "name": "UFC Fight Night 199: Lopes vs. Kovac (synthetic)",
+  "date": "2026-10-24",
+  "location": null,
+  "start": "2026-10-24T19:20:00.000Z"
+ },
+ "minEv": 0.03,
+ "sides": {
+  "mode": "value",
+  "summary": "2 side prices beat the book by 3%+ per $1. Best: Tariq Castro at -165 (our number 65.5% vs 62.3% implied).",
+  "items": [
+   {
+    "bout": "5754202",
+    "market": "win",
+    "side": "B",
+    "title": "Tariq Castro",
+    "sub": "Mateo Borges vs Tariq Castro",
+    "prob": 0.6550666666666667,
+    "fairOdds": "−190",
+    "book": {
+     "raw": "-165",
+     "dec": 1.606060606060606,
+     "implied": 0.6226415094339623,
+     "ev": 0.05207676767676772
+    },
+    "reasons": [
+     "Vegas line −165: the market gives 60%",
+     "Rating 1679 vs 1439 (+240); 22-6 in tracked UFC bouts",
+     "Striking differential 50 significant strikes per 15 minutes better (lands 97, absorbs 60)",
+     "Grappling: 3.4 takedowns per 15 vs 0.9; controls where it goes",
+     "Reach 78\" vs 75\""
+    ],
+    "outcome": null
+   },
+   {
+    "bout": "5754203",
+    "market": "win",
+    "side": "B",
+    "title": "Tariq Novak",
+    "sub": "Vito Novak vs Tariq Novak",
+    "prob": 0.6284,
+    "fairOdds": "−169",
+    "book": {
+     "raw": "-150",
+     "dec": 1.6666666666666665,
+     "implied": 0.6000000000000001,
+     "ev": 0.04733333333333323
+    },
+    "reasons": [
+     "Vegas line −150: the market gives 57%",
+     "Rating 1597 vs 1389 (+208); 20-10 in tracked UFC bouts",
+     "Striking differential 21 significant strikes per 15 minutes worse (lands 59, absorbs 65)",
+     "Grappling: 2.9 takedowns per 15 vs 0.9; controls where it goes",
+     "Reach 73\" vs 66\""
+    ],
+    "outcome": null
+   }
+  ]
+ },
+ "props": {
+  "mode": "value",
+  "summary": "6 prop prices beat the book by 3%+ per $1. Best: Ilir Kovac by KO/TKO at +250 (our number 46.1% vs 28.6% implied).",
+  "items": [
+   {
+    "bout": "5754200",
+    "market": "ko",
+    "side": "B",
+    "title": "Ilir Kovac by KO/TKO",
+    "sub": "Dario Lopes vs Ilir Kovac",
+    "prob": 0.4610666666666667,
+    "fairOdds": "+117",
+    "book": {
+     "raw": "+250",
+     "dec": 3.5,
+     "implied": 0.2857142857142857,
+     "ev": 0.6137333333333335
+    },
+    "reasons": [
+     "Ilir Kovac: 2 KO wins; Dario Lopes has been stopped by strikes 2 times",
+     "5-round heavyweight bout"
+    ],
+    "outcome": null
+   },
+   {
+    "bout": "5754203",
+    "market": "sub",
+    "side": "B",
+    "title": "Tariq Novak by submission",
+    "sub": "Vito Novak vs Tariq Novak",
+    "prob": 0.1794,
+    "fairOdds": "+457",
+    "book": {
+     "raw": "+775",
+     "dec": 8.75,
+     "implied": 0.11428571428571428,
+     "ev": 0.56975
+    },
+    "reasons": [
+     "Tariq Novak: 7 submission wins, 0.3 attempts per 15; Vito Novak tapped 3 times",
+     "3-round women's flyweight bout"
+    ],
+    "outcome": null
+   },
+   {
+    "bout": "5754204",
+    "market": "sub",
+    "side": "B",
+    "title": "Tariq Esposito by submission",
+    "sub": "Luka Esposito vs Tariq Esposito",
+    "prob": 0.16286666666666666,
+    "fairOdds": "+514",
+    "book": {
+     "raw": "+805",
+     "dec": 9.05,
+     "implied": 0.11049723756906077,
+     "ev": 0.4739433333333334
+    },
+    "reasons": [
+     "Tariq Esposito: 4 submission wins, 0.8 attempts per 15; Luka Esposito tapped 1 time",
+     "3-round lightweight bout"
+    ],
+    "outcome": null
+   },
+   {
+    "bout": "5754202",
+    "market": "dec",
+    "side": "A",
+    "title": "Mateo Borges by decision",
+    "sub": "Mateo Borges vs Tariq Castro",
+    "prob": 0.2673333333333333,
+    "fairOdds": "+274",
+    "book": {
+     "raw": "+400",
+     "dec": 5,
+     "implied": 0.2,
+     "ev": 0.33666666666666645
+    },
+    "reasons": [
+     "Mateo Borges has 4 decision wins; Tariq Castro has been finished 0 times",
+     "3-round bantamweight bout"
+    ],
+    "outcome": null
+   },
+   {
+    "bout": "5754200",
+    "market": "sub",
+    "side": "B",
+    "title": "Ilir Kovac by submission",
+    "sub": "Dario Lopes vs Ilir Kovac",
+    "prob": 0.20766666666666667,
+    "fairOdds": "+382",
+    "book": {
+     "raw": "+525",
+     "dec": 6.25,
+     "implied": 0.16,
+     "ev": 0.2979166666666666
+    },
+    "reasons": [
+     "Ilir Kovac: 1 submission wins, 0.4 attempts per 15; Dario Lopes tapped 0 times",
+     "5-round heavyweight bout"
+    ],
+    "outcome": null
+   },
+   {
+    "bout": "5754205",
+    "market": "sub",
+    "side": "A",
+    "title": "Kiko Almeida by submission",
+    "sub": "Kiko Almeida vs Alex Almeida",
+    "prob": 0.1244,
+    "fairOdds": "+704",
+    "book": {
+     "raw": "+915",
+     "dec": 10.15,
+     "implied": 0.09852216748768472,
+     "ev": 0.2626600000000001
+    },
+    "reasons": [
+     "Kiko Almeida: 3 submission wins, 0.3 attempts per 15; Alex Almeida tapped 3 times",
+     "3-round flyweight bout"
+    ],
+    "outcome": null
+   }
+  ]
+ },
+ "parlays": {
+  "mode": "value",
+  "summary": "Built from the Vegas moneyline prices, every leg +EV on its own. The best 2-leg ticket hits in 41.5% of simulated cards, expected +$0.11 per $1.",
+  "bySize": {
+   "3": {
+    "note": "Only 2 eligible legs, so these are 2-leg tickets.",
+    "parlays": [
+     {
+      "joint": 0.4146666666666667,
+      "independent": 0.41164389333333334,
+      "fairOdds": "+141",
+      "bookDecimal": 2.6767676767676765,
+      "ev": 0.10996632996632982,
+      "legs": [
+       {
+        "bout": "5754202",
+        "market": "win",
+        "side": "B",
+        "dec": 1.606060606060606,
+        "prob": 0.6550666666666667,
+        "title": "Tariq Castro",
+        "outcome": null
+       },
+       {
+        "bout": "5754203",
+        "market": "win",
+        "side": "B",
+        "dec": 1.6666666666666665,
+        "prob": 0.6284,
+        "title": "Tariq Novak",
+        "outcome": null
+       }
+      ],
+      "outcome": null
+     }
+    ]
+   },
+   "4": {
+    "note": "Only 2 eligible legs, so these are 2-leg tickets.",
+    "parlays": [
+     {
+      "joint": 0.4146666666666667,
+      "independent": 0.41164389333333334,
+      "fairOdds": "+141",
+      "bookDecimal": 2.6767676767676765,
+      "ev": 0.10996632996632982,
+      "legs": [
+       {
+        "bout": "5754202",
+        "market": "win",
+        "side": "B",
+        "dec": 1.606060606060606,
+        "prob": 0.6550666666666667,
+        "title": "Tariq Castro",
+        "outcome": null
+       },
+       {
+        "bout": "5754203",
+        "market": "win",
+        "side": "B",
+        "dec": 1.6666666666666665,
+        "prob": 0.6284,
+        "title": "Tariq Novak",
+        "outcome": null
+       }
+      ],
+      "outcome": null
+     }
+    ]
+   },
+   "5": {
+    "note": "Only 2 eligible legs, so these are 2-leg tickets.",
+    "parlays": [
+     {
+      "joint": 0.4146666666666667,
+      "independent": 0.41164389333333334,
+      "fairOdds": "+141",
+      "bookDecimal": 2.6767676767676765,
+      "ev": 0.10996632996632982,
+      "legs": [
+       {
+        "bout": "5754202",
+        "market": "win",
+        "side": "B",
+        "dec": 1.606060606060606,
+        "prob": 0.6550666666666667,
+        "title": "Tariq Castro",
+        "outcome": null
+       },
+       {
+        "bout": "5754203",
+        "market": "win",
+        "side": "B",
+        "dec": 1.6666666666666665,
+        "prob": 0.6284,
+        "title": "Tariq Novak",
+        "outcome": null
+       }
+      ],
+      "outcome": null
+     }
+    ]
+   }
+  }
+ },
+ "priced": 120,
+ "bookName": "Vegas",
+ "generatedAt": "2026-12-20T03:35:45.185Z",
+ "lock": {
+  "state": "off"
+ },
+ "book": {
+  "matched": 0,
+  "skipped": [],
+  "rows": [
+   {
+    "bout": "5754200",
+    "market": "win",
+    "side": "A",
+    "dec": 4.7,
+    "raw": "+370"
+   },
+   {
+    "bout": "5754200",
+    "market": "ko",
+    "side": "A",
+    "dec": 13.7,
+    "raw": "+1270"
+   },
+   {
+    "bout": "5754200",
+    "market": "sub",
+    "side": "A",
+    "dec": 24.65,
+    "raw": "+2365"
+   },
+   {
+    "bout": "5754200",
+    "market": "dec",
+    "side": "A",
+    "dec": 9.85,
+    "raw": "+885"
+   },
+   {
+    "bout": "5754200",
+    "market": "win",
+    "side": "B",
+    "dec": 1.2,
+    "raw": "-500"
+   },
+   {
+    "bout": "5754200",
+    "market": "ko",
+    "side": "B",
+    "dec": 3.5,
+    "raw": "+250"
+   },
+   {
+    "bout": "5754200",
+    "market": "sub",
+    "side": "B",
+    "dec": 6.25,
+    "raw": "+525"
+   },
+   {
+    "bout": "5754200",
+    "market": "dec",
+    "side": "B",
+    "dec": 2.5,
+    "raw": "+150"
+   },
+   {
+    "bout": "5754200",
+    "market": "over",
+    "line": 3.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754200",
+    "market": "under",
+    "line": 3.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754201",
+    "market": "win",
+    "side": "A",
+    "dec": 2.05,
+    "raw": "+105"
+   },
+   {
+    "bout": "5754201",
+    "market": "ko",
+    "side": "A",
+    "dec": 5.95,
+    "raw": "+495"
+   },
+   {
+    "bout": "5754201",
+    "market": "sub",
+    "side": "A",
+    "dec": 10.75,
+    "raw": "+975"
+   },
+   {
+    "bout": "5754201",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.3,
+    "raw": "+330"
+   },
+   {
+    "bout": "5754201",
+    "market": "win",
+    "side": "B",
+    "dec": 1.8,
+    "raw": "-125"
+   },
+   {
+    "bout": "5754201",
+    "market": "ko",
+    "side": "B",
+    "dec": 5.2,
+    "raw": "+420"
+   },
+   {
+    "bout": "5754201",
+    "market": "sub",
+    "side": "B",
+    "dec": 9.35,
+    "raw": "+835"
+   },
+   {
+    "bout": "5754201",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.75,
+    "raw": "+275"
+   },
+   {
+    "bout": "5754201",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754201",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754202",
+    "market": "win",
+    "side": "A",
+    "dec": 2.4,
+    "raw": "+140"
+   },
+   {
+    "bout": "5754202",
+    "market": "ko",
+    "side": "A",
+    "dec": 6.9,
+    "raw": "+590"
+   },
+   {
+    "bout": "5754202",
+    "market": "sub",
+    "side": "A",
+    "dec": 12.45,
+    "raw": "+1145"
+   },
+   {
+    "bout": "5754202",
+    "market": "dec",
+    "side": "A",
+    "dec": 5,
+    "raw": "+400"
+   },
+   {
+    "bout": "5754202",
+    "market": "win",
+    "side": "B",
+    "dec": 1.606060606060606,
+    "raw": "-165"
+   },
+   {
+    "bout": "5754202",
+    "market": "ko",
+    "side": "B",
+    "dec": 4.65,
+    "raw": "+365"
+   },
+   {
+    "bout": "5754202",
+    "market": "sub",
+    "side": "B",
+    "dec": 8.35,
+    "raw": "+735"
+   },
+   {
+    "bout": "5754202",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.35,
+    "raw": "+235"
+   },
+   {
+    "bout": "5754202",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754202",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754203",
+    "market": "win",
+    "side": "A",
+    "dec": 2.25,
+    "raw": "+125"
+   },
+   {
+    "bout": "5754203",
+    "market": "ko",
+    "side": "A",
+    "dec": 6.45,
+    "raw": "+545"
+   },
+   {
+    "bout": "5754203",
+    "market": "sub",
+    "side": "A",
+    "dec": 11.65,
+    "raw": "+1065"
+   },
+   {
+    "bout": "5754203",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.65,
+    "raw": "+365"
+   },
+   {
+    "bout": "5754203",
+    "market": "win",
+    "side": "B",
+    "dec": 1.6666666666666665,
+    "raw": "-150"
+   },
+   {
+    "bout": "5754203",
+    "market": "ko",
+    "side": "B",
+    "dec": 4.85,
+    "raw": "+385"
+   },
+   {
+    "bout": "5754203",
+    "market": "sub",
+    "side": "B",
+    "dec": 8.75,
+    "raw": "+775"
+   },
+   {
+    "bout": "5754203",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.5,
+    "raw": "+250"
+   },
+   {
+    "bout": "5754203",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754203",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754204",
+    "market": "win",
+    "side": "A",
+    "dec": 2.15,
+    "raw": "+115"
+   },
+   {
+    "bout": "5754204",
+    "market": "ko",
+    "side": "A",
+    "dec": 6.2,
+    "raw": "+520"
+   },
+   {
+    "bout": "5754204",
+    "market": "sub",
+    "side": "A",
+    "dec": 11.2,
+    "raw": "+1020"
+   },
+   {
+    "bout": "5754204",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.5,
+    "raw": "+350"
+   },
+   {
+    "bout": "5754204",
+    "market": "win",
+    "side": "B",
+    "dec": 1.7407407407407407,
+    "raw": "-135"
+   },
+   {
+    "bout": "5754204",
+    "market": "ko",
+    "side": "B",
+    "dec": 5,
+    "raw": "+400"
+   },
+   {
+    "bout": "5754204",
+    "market": "sub",
+    "side": "B",
+    "dec": 9.05,
+    "raw": "+805"
+   },
+   {
+    "bout": "5754204",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.6,
+    "raw": "+260"
+   },
+   {
+    "bout": "5754204",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754204",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754205",
+    "market": "win",
+    "side": "A",
+    "dec": 1.9523809523809523,
+    "raw": "-105"
+   },
+   {
+    "bout": "5754205",
+    "market": "ko",
+    "side": "A",
+    "dec": 5.65,
+    "raw": "+465"
+   },
+   {
+    "bout": "5754205",
+    "market": "sub",
+    "side": "A",
+    "dec": 10.15,
+    "raw": "+915"
+   },
+   {
+    "bout": "5754205",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.05,
+    "raw": "+305"
+   },
+   {
+    "bout": "5754205",
+    "market": "win",
+    "side": "B",
+    "dec": 1.8695652173913042,
+    "raw": "-115"
+   },
+   {
+    "bout": "5754205",
+    "market": "ko",
+    "side": "B",
+    "dec": 5.45,
+    "raw": "+445"
+   },
+   {
+    "bout": "5754205",
+    "market": "sub",
+    "side": "B",
+    "dec": 9.85,
+    "raw": "+885"
+   },
+   {
+    "bout": "5754205",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.95,
+    "raw": "+295"
+   },
+   {
+    "bout": "5754205",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754205",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754206",
+    "market": "win",
+    "side": "A",
+    "dec": 2.55,
+    "raw": "+155"
+   },
+   {
+    "bout": "5754206",
+    "market": "ko",
+    "side": "A",
+    "dec": 7.4,
+    "raw": "+640"
+   },
+   {
+    "bout": "5754206",
+    "market": "sub",
+    "side": "A",
+    "dec": 13.3,
+    "raw": "+1230"
+   },
+   {
+    "bout": "5754206",
+    "market": "dec",
+    "side": "A",
+    "dec": 5.3,
+    "raw": "+430"
+   },
+   {
+    "bout": "5754206",
+    "market": "win",
+    "side": "B",
+    "dec": 1.5405405405405406,
+    "raw": "-185"
+   },
+   {
+    "bout": "5754206",
+    "market": "ko",
+    "side": "B",
+    "dec": 4.45,
+    "raw": "+345"
+   },
+   {
+    "bout": "5754206",
+    "market": "sub",
+    "side": "B",
+    "dec": 8,
+    "raw": "+700"
+   },
+   {
+    "bout": "5754206",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.2,
+    "raw": "+220"
+   },
+   {
+    "bout": "5754206",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754206",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754207",
+    "market": "win",
+    "side": "A",
+    "dec": 2.4,
+    "raw": "+140"
+   },
+   {
+    "bout": "5754207",
+    "market": "ko",
+    "side": "A",
+    "dec": 7,
+    "raw": "+600"
+   },
+   {
+    "bout": "5754207",
+    "market": "sub",
+    "side": "A",
+    "dec": 12.65,
+    "raw": "+1165"
+   },
+   {
+    "bout": "5754207",
+    "market": "dec",
+    "side": "A",
+    "dec": 5.05,
+    "raw": "+405"
+   },
+   {
+    "bout": "5754207",
+    "market": "win",
+    "side": "B",
+    "dec": 1.5882352941176472,
+    "raw": "-170"
+   },
+   {
+    "bout": "5754207",
+    "market": "ko",
+    "side": "B",
+    "dec": 4.6,
+    "raw": "+360"
+   },
+   {
+    "bout": "5754207",
+    "market": "sub",
+    "side": "B",
+    "dec": 8.25,
+    "raw": "+725"
+   },
+   {
+    "bout": "5754207",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.3,
+    "raw": "+230"
+   },
+   {
+    "bout": "5754207",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754207",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754208",
+    "market": "win",
+    "side": "A",
+    "dec": 1.9523809523809523,
+    "raw": "-105"
+   },
+   {
+    "bout": "5754208",
+    "market": "ko",
+    "side": "A",
+    "dec": 5.6,
+    "raw": "+460"
+   },
+   {
+    "bout": "5754208",
+    "market": "sub",
+    "side": "A",
+    "dec": 10.1,
+    "raw": "+910"
+   },
+   {
+    "bout": "5754208",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.05,
+    "raw": "+305"
+   },
+   {
+    "bout": "5754208",
+    "market": "win",
+    "side": "B",
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754208",
+    "market": "ko",
+    "side": "B",
+    "dec": 5.5,
+    "raw": "+450"
+   },
+   {
+    "bout": "5754208",
+    "market": "sub",
+    "side": "B",
+    "dec": 9.9,
+    "raw": "+890"
+   },
+   {
+    "bout": "5754208",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.95,
+    "raw": "+295"
+   },
+   {
+    "bout": "5754208",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754208",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754209",
+    "market": "win",
+    "side": "A",
+    "dec": 2,
+    "raw": "-100"
+   },
+   {
+    "bout": "5754209",
+    "market": "ko",
+    "side": "A",
+    "dec": 5.75,
+    "raw": "+475"
+   },
+   {
+    "bout": "5754209",
+    "market": "sub",
+    "side": "A",
+    "dec": 10.35,
+    "raw": "+935"
+   },
+   {
+    "bout": "5754209",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.15,
+    "raw": "+315"
+   },
+   {
+    "bout": "5754209",
+    "market": "win",
+    "side": "B",
+    "dec": 1.8695652173913042,
+    "raw": "-115"
+   },
+   {
+    "bout": "5754209",
+    "market": "ko",
+    "side": "B",
+    "dec": 5.4,
+    "raw": "+440"
+   },
+   {
+    "bout": "5754209",
+    "market": "sub",
+    "side": "B",
+    "dec": 9.7,
+    "raw": "+870"
+   },
+   {
+    "bout": "5754209",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.85,
+    "raw": "+285"
+   },
+   {
+    "bout": "5754209",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754209",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754210",
+    "market": "win",
+    "side": "A",
+    "dec": 2.25,
+    "raw": "+125"
+   },
+   {
+    "bout": "5754210",
+    "market": "ko",
+    "side": "A",
+    "dec": 6.55,
+    "raw": "+555"
+   },
+   {
+    "bout": "5754210",
+    "market": "sub",
+    "side": "A",
+    "dec": 11.75,
+    "raw": "+1075"
+   },
+   {
+    "bout": "5754210",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.7,
+    "raw": "+370"
+   },
+   {
+    "bout": "5754210",
+    "market": "win",
+    "side": "B",
+    "dec": 1.6666666666666665,
+    "raw": "-150"
+   },
+   {
+    "bout": "5754210",
+    "market": "ko",
+    "side": "B",
+    "dec": 4.85,
+    "raw": "+385"
+   },
+   {
+    "bout": "5754210",
+    "market": "sub",
+    "side": "B",
+    "dec": 8.7,
+    "raw": "+770"
+   },
+   {
+    "bout": "5754210",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.5,
+    "raw": "+250"
+   },
+   {
+    "bout": "5754210",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754210",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   },
+   {
+    "bout": "5754211",
+    "market": "win",
+    "side": "A",
+    "dec": 2.05,
+    "raw": "+105"
+   },
+   {
+    "bout": "5754211",
+    "market": "ko",
+    "side": "A",
+    "dec": 5.9,
+    "raw": "+490"
+   },
+   {
+    "bout": "5754211",
+    "market": "sub",
+    "side": "A",
+    "dec": 10.65,
+    "raw": "+965"
+   },
+   {
+    "bout": "5754211",
+    "market": "dec",
+    "side": "A",
+    "dec": 4.25,
+    "raw": "+325"
+   },
+   {
+    "bout": "5754211",
+    "market": "win",
+    "side": "B",
+    "dec": 1.8,
+    "raw": "-125"
+   },
+   {
+    "bout": "5754211",
+    "market": "ko",
+    "side": "B",
+    "dec": 5.25,
+    "raw": "+425"
+   },
+   {
+    "bout": "5754211",
+    "market": "sub",
+    "side": "B",
+    "dec": 9.4,
+    "raw": "+840"
+   },
+   {
+    "bout": "5754211",
+    "market": "dec",
+    "side": "B",
+    "dec": 3.75,
+    "raw": "+275"
+   },
+   {
+    "bout": "5754211",
+    "market": "over",
+    "line": 2.5,
+    "dec": 1.8333333333333335,
+    "raw": "-120"
+   },
+   {
+    "bout": "5754211",
+    "market": "under",
+    "line": 2.5,
+    "dec": 1.9090909090909092,
+    "raw": "-110"
+   }
+  ],
+  "source": "Vegas"
+ }
+}

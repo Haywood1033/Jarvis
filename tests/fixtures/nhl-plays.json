@@ -1,0 +1,2810 @@
+{
+ "date": "2026-11-03",
+ "minEv": 0.03,
+ "sharp": {
+  "slateRead": "6 games still to start. Highest-event game: ELM @ EAS at 6.68 goals. 6 teams are on the second night of a back-to-back. 1 Elite-tagged scorer on the board. 2 scorers have workload, matchup and form all lining up. That's agreement among the inputs, not a proven edge: check each against a price.",
+  "criteria": "All-Star+ tag · workload + matchup + form all firing · 20%+ to score · ranked by chance",
+  "sharp": [
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021440",
+    "player": 8470697,
+    "name": "Wyatt Carlsson II",
+    "team": "ELM",
+    "opp": "EAS",
+    "pos": "F",
+    "sub": "ELM @ EAS",
+    "title": "Wyatt Carlsson II anytime goal",
+    "prob": 0.4514666666666667,
+    "base": 0.4954054280664488,
+    "tier": "Elite",
+    "count": 6,
+    "signals": [
+     {
+      "key": "volume",
+      "icon": "🎯",
+      "label": "Shot volume",
+      "detail": "3.3 expected shots"
+     },
+     {
+      "key": "minutes",
+      "icon": "⏱",
+      "label": "Top-line minutes",
+      "detail": "18.7 min a night"
+     },
+     {
+      "key": "finisher",
+      "icon": "🏒",
+      "label": "Finisher",
+      "detail": "16.0% vs 11.3% for his position"
+     },
+     {
+      "key": "hot",
+      "icon": "🔥",
+      "label": "Hot form",
+      "detail": "5 G, 4.0 shots a game in his last 5"
+     },
+     {
+      "key": "leaky",
+      "icon": "🚪",
+      "label": "Leaky defense",
+      "detail": "opponent allows 33.0 shots vs league 30.4"
+     },
+     {
+      "key": "highEvent",
+      "icon": "💥",
+      "label": "High-event game",
+      "detail": "model total 6.68 vs league 6.12"
+     }
+    ],
+    "areas": {
+     "workload": true,
+     "matchup": true,
+     "form": true
+    },
+    "fair": "+122",
+    "bookPrice": null,
+    "sharp": true,
+    "risk": false,
+    "flags": [],
+    "marketWarn": null,
+    "why": [
+     "game total 6.68 goals vs league 6.12",
+     "EAS allow 33 shots a game vs league 30.4"
+    ],
+    "whyDown": [
+     "shooting 25.5% this season (12 on 47); the model uses 16.0%, since finishing evens out",
+     "3.3 expected shots vs his 3.9 a game",
+     "Teuvo Eklund 90.7% save rate vs league 90.3% (projected starter)"
+    ],
+    "last10": [
+     {
+      "date": "2026-10-31",
+      "opp": "DUN",
+      "toi": 20,
+      "shots": 4,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-28",
+      "opp": "OAK",
+      "toi": 20.8,
+      "shots": 4,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-27",
+      "opp": "EAS",
+      "toi": 19.5,
+      "shots": 0,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-26",
+      "opp": "NOR",
+      "toi": 16.8,
+      "shots": 5,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "VAL",
+      "toi": 19.3,
+      "shots": 7,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "JUN",
+      "toi": 19,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "FOX",
+      "toi": 17.2,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "HAR",
+      "toi": 17.1,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-16",
+      "opp": "FAI",
+      "toi": 16.2,
+      "shots": 3,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-13",
+      "opp": "STO",
+      "toi": 16.4,
+      "shots": 6,
+      "goals": 1
+     }
+    ],
+    "season": {
+     "gp": 12,
+     "goals": 12,
+     "shots": 47,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 18.570000000000004
+    }
+   },
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021442",
+    "player": 8470312,
+    "name": "Mikko Makar",
+    "team": "NOR",
+    "opp": "FOX",
+    "pos": "F",
+    "sub": "NOR @ FOX",
+    "title": "Mikko Makar anytime goal",
+    "prob": 0.4494,
+    "base": 0.47869947047387496,
+    "tier": "All-Star",
+    "count": 5,
+    "signals": [
+     {
+      "key": "volume",
+      "icon": "🎯",
+      "label": "Shot volume",
+      "detail": "3.1 expected shots"
+     },
+     {
+      "key": "minutes",
+      "icon": "⏱",
+      "label": "Top-line minutes",
+      "detail": "19.2 min a night"
+     },
+     {
+      "key": "finisher",
+      "icon": "🏒",
+      "label": "Finisher",
+      "detail": "16.1% vs 11.3% for his position"
+     },
+     {
+      "key": "hot",
+      "icon": "🔥",
+      "label": "Hot form",
+      "detail": "3 G, 2.8 shots a game in his last 5"
+     },
+     {
+      "key": "leaky",
+      "icon": "🚪",
+      "label": "Leaky defense",
+      "detail": "opponent allows 33.3 shots vs league 30.4"
+     }
+    ],
+    "areas": {
+     "workload": true,
+     "matchup": true,
+     "form": true
+    },
+    "fair": "+123",
+    "bookPrice": null,
+    "sharp": true,
+    "risk": false,
+    "flags": [
+     {
+      "key": "market",
+      "text": "market disagrees: it expects NOR to score about 2.9 goals, we have 3.5"
+     }
+    ],
+    "marketWarn": {
+     "key": "market",
+     "text": "market disagrees: it expects NOR to score about 2.9 goals, we have 3.5"
+    },
+    "why": [
+     "FOX allow 33.3 shots a game vs league 30.4",
+     "Rasmus Eklund II 90.0% save rate vs league 90.3% (projected starter)",
+     "game total 6.35 goals vs league 6.12"
+    ],
+    "whyDown": [
+     "shooting 27.3% this season (12 on 44); the model uses 16.1%, since finishing evens out",
+     "3.1 expected shots vs his 3.4 a game"
+    ],
+    "last10": [
+     {
+      "date": "2026-10-31",
+      "opp": "JUN",
+      "toi": 21,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-30",
+      "opp": "GRA",
+      "toi": 20.4,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-29",
+      "opp": "VAL",
+      "toi": 18.6,
+      "shots": 7,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-26",
+      "opp": "ELM",
+      "toi": 17.4,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-25",
+      "opp": "KIN",
+      "toi": 18.4,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "BRO",
+      "toi": 19.2,
+      "shots": 4,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "HAR",
+      "toi": 20.8,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "CLE",
+      "toi": 17.1,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "WES",
+      "toi": 16.9,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-15",
+      "opp": "JUN",
+      "toi": 18.1,
+      "shots": 2,
+      "goals": 0
+     }
+    ],
+    "season": {
+     "gp": 13,
+     "goals": 12,
+     "shots": 44,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 19.244615384615386
+    }
+   }
+  ],
+  "best": [
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021440",
+    "player": 8470697,
+    "name": "Wyatt Carlsson II",
+    "team": "ELM",
+    "opp": "EAS",
+    "pos": "F",
+    "sub": "ELM @ EAS",
+    "title": "Wyatt Carlsson II anytime goal",
+    "prob": 0.4514666666666667,
+    "base": 0.4954054280664488,
+    "tier": "Elite",
+    "count": 6,
+    "signals": [
+     {
+      "key": "volume",
+      "icon": "🎯",
+      "label": "Shot volume",
+      "detail": "3.3 expected shots"
+     },
+     {
+      "key": "minutes",
+      "icon": "⏱",
+      "label": "Top-line minutes",
+      "detail": "18.7 min a night"
+     },
+     {
+      "key": "finisher",
+      "icon": "🏒",
+      "label": "Finisher",
+      "detail": "16.0% vs 11.3% for his position"
+     },
+     {
+      "key": "hot",
+      "icon": "🔥",
+      "label": "Hot form",
+      "detail": "5 G, 4.0 shots a game in his last 5"
+     },
+     {
+      "key": "leaky",
+      "icon": "🚪",
+      "label": "Leaky defense",
+      "detail": "opponent allows 33.0 shots vs league 30.4"
+     },
+     {
+      "key": "highEvent",
+      "icon": "💥",
+      "label": "High-event game",
+      "detail": "model total 6.68 vs league 6.12"
+     }
+    ],
+    "areas": {
+     "workload": true,
+     "matchup": true,
+     "form": true
+    },
+    "fair": "+122",
+    "bookPrice": null,
+    "sharp": true,
+    "risk": false,
+    "flags": [],
+    "marketWarn": null,
+    "why": [
+     "game total 6.68 goals vs league 6.12",
+     "EAS allow 33 shots a game vs league 30.4"
+    ],
+    "whyDown": [
+     "shooting 25.5% this season (12 on 47); the model uses 16.0%, since finishing evens out",
+     "3.3 expected shots vs his 3.9 a game",
+     "Teuvo Eklund 90.7% save rate vs league 90.3% (projected starter)"
+    ],
+    "last10": [
+     {
+      "date": "2026-10-31",
+      "opp": "DUN",
+      "toi": 20,
+      "shots": 4,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-28",
+      "opp": "OAK",
+      "toi": 20.8,
+      "shots": 4,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-27",
+      "opp": "EAS",
+      "toi": 19.5,
+      "shots": 0,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-26",
+      "opp": "NOR",
+      "toi": 16.8,
+      "shots": 5,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "VAL",
+      "toi": 19.3,
+      "shots": 7,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "JUN",
+      "toi": 19,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "FOX",
+      "toi": 17.2,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "HAR",
+      "toi": 17.1,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-16",
+      "opp": "FAI",
+      "toi": 16.2,
+      "shots": 3,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-13",
+      "opp": "STO",
+      "toi": 16.4,
+      "shots": 6,
+      "goals": 1
+     }
+    ],
+    "season": {
+     "gp": 12,
+     "goals": 12,
+     "shots": 47,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 18.570000000000004
+    }
+   },
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021442",
+    "player": 8470312,
+    "name": "Mikko Makar",
+    "team": "NOR",
+    "opp": "FOX",
+    "pos": "F",
+    "sub": "NOR @ FOX",
+    "title": "Mikko Makar anytime goal",
+    "prob": 0.4494,
+    "base": 0.47869947047387496,
+    "tier": "All-Star",
+    "count": 5,
+    "signals": [
+     {
+      "key": "volume",
+      "icon": "🎯",
+      "label": "Shot volume",
+      "detail": "3.1 expected shots"
+     },
+     {
+      "key": "minutes",
+      "icon": "⏱",
+      "label": "Top-line minutes",
+      "detail": "19.2 min a night"
+     },
+     {
+      "key": "finisher",
+      "icon": "🏒",
+      "label": "Finisher",
+      "detail": "16.1% vs 11.3% for his position"
+     },
+     {
+      "key": "hot",
+      "icon": "🔥",
+      "label": "Hot form",
+      "detail": "3 G, 2.8 shots a game in his last 5"
+     },
+     {
+      "key": "leaky",
+      "icon": "🚪",
+      "label": "Leaky defense",
+      "detail": "opponent allows 33.3 shots vs league 30.4"
+     }
+    ],
+    "areas": {
+     "workload": true,
+     "matchup": true,
+     "form": true
+    },
+    "fair": "+123",
+    "bookPrice": null,
+    "sharp": true,
+    "risk": false,
+    "flags": [
+     {
+      "key": "market",
+      "text": "market disagrees: it expects NOR to score about 2.9 goals, we have 3.5"
+     }
+    ],
+    "marketWarn": {
+     "key": "market",
+     "text": "market disagrees: it expects NOR to score about 2.9 goals, we have 3.5"
+    },
+    "why": [
+     "FOX allow 33.3 shots a game vs league 30.4",
+     "Rasmus Eklund II 90.0% save rate vs league 90.3% (projected starter)",
+     "game total 6.35 goals vs league 6.12"
+    ],
+    "whyDown": [
+     "shooting 27.3% this season (12 on 44); the model uses 16.1%, since finishing evens out",
+     "3.1 expected shots vs his 3.4 a game"
+    ],
+    "last10": [
+     {
+      "date": "2026-10-31",
+      "opp": "JUN",
+      "toi": 21,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-30",
+      "opp": "GRA",
+      "toi": 20.4,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-29",
+      "opp": "VAL",
+      "toi": 18.6,
+      "shots": 7,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-26",
+      "opp": "ELM",
+      "toi": 17.4,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-25",
+      "opp": "KIN",
+      "toi": 18.4,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "BRO",
+      "toi": 19.2,
+      "shots": 4,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "HAR",
+      "toi": 20.8,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "CLE",
+      "toi": 17.1,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "WES",
+      "toi": 16.9,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-15",
+      "opp": "JUN",
+      "toi": 18.1,
+      "shots": 2,
+      "goals": 0
+     }
+    ],
+    "season": {
+     "gp": 13,
+     "goals": 12,
+     "shots": 44,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 19.244615384615386
+    }
+   },
+   {
+    "kind": "saves",
+    "market": "saves",
+    "game": "2026021440",
+    "goalieTeam": "away",
+    "name": "Sami Dahlin II",
+    "team": "ELM",
+    "opp": "EAS",
+    "sub": "ELM @ EAS",
+    "title": "Sami Dahlin II over 25.5 saves",
+    "side": "over",
+    "prob": 0.7401333333333333,
+    "tier": "Elite",
+    "line": 25.5,
+    "avg": 25.2,
+    "fair": "−285",
+    "bookPrice": null,
+    "confirmed": false,
+    "signals": [
+     {
+      "key": "busy",
+      "icon": "🧱",
+      "label": "Busy night",
+      "detail": "32.7 shots against projected vs league 30.4"
+     },
+     {
+      "key": "shooters",
+      "icon": "🎯",
+      "label": "Shot-heavy opponent",
+      "detail": "opponent takes 32.8 shots a game"
+     }
+    ],
+    "why": [
+     "Season 25.2 saves a start; the model has 29.5 tonight (80% of sims 21–38)",
+     "32.7 shots against projected: EAS take 32.8 a game",
+     "Projected starter: books void the bet if he sits"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021439",
+    "player": 8470579,
+    "name": "Elias Yakupov",
+    "team": "ZEN",
+    "opp": "YAR",
+    "sub": "YAR @ ZEN",
+    "title": "Elias Yakupov under 4.5 shots",
+    "side": "under",
+    "prob": 0.8295333333333333,
+    "tier": "Elite",
+    "line": 4.5,
+    "avg": 4,
+    "fair": "−487",
+    "bookPrice": null,
+    "why": [
+     "Season 4.0 shots a game; the model expects 2.92 tonight",
+     "16.2 min a night · 10.7 shots per 60",
+     "shooting 13.6% this season (6 on 44); the model uses 11.1%, since finishing evens out"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021438",
+    "player": 8470546,
+    "name": "Viktor Vatanen",
+    "team": "WES",
+    "opp": "RID",
+    "sub": "WES @ RID",
+    "title": "Viktor Vatanen under 2.5 shots",
+    "side": "under",
+    "prob": 0.7612666666666666,
+    "tier": "All-Star",
+    "line": 2.5,
+    "avg": 2,
+    "fair": "−319",
+    "bookPrice": null,
+    "why": [
+     "Season 2.0 shots a game; the model expects 1.68 tonight",
+     "17.6 min a night · 5.7 shots per 60",
+     "Filip Rantanen 91.5% save rate vs league 90.3% (projected starter)"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021438",
+    "player": 8470542,
+    "name": "Rasmus Vatanen",
+    "team": "WES",
+    "opp": "RID",
+    "sub": "WES @ RID",
+    "title": "Rasmus Vatanen under 3.5 shots",
+    "side": "under",
+    "prob": 0.7525999999999999,
+    "tier": "All-Star",
+    "line": 3.5,
+    "avg": 3,
+    "fair": "−304",
+    "bookPrice": null,
+    "why": [
+     "Season 3.0 shots a game; the model expects 2.5 tonight",
+     "22.9 min a night · 6.5 shots per 60",
+     "Filip Rantanen 91.5% save rate vs league 90.3% (projected starter)"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021441",
+    "player": 8470379,
+    "name": "Elias Pettersson",
+    "team": "PIN",
+    "opp": "MAP",
+    "sub": "PIN @ MAP",
+    "title": "Elias Pettersson under 2.5 shots",
+    "side": "under",
+    "prob": 0.7351333333333334,
+    "tier": "All-Star",
+    "line": 2.5,
+    "avg": 2.25,
+    "fair": "−278",
+    "bookPrice": null,
+    "why": [
+     "Season 2.3 shots a game; the model expects 1.78 tonight",
+     "15.8 min a night · 6.2 shots per 60",
+     "Liam Makar 90.6% save rate vs league 90.3% (projected starter)"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021438",
+    "player": 8470408,
+    "name": "Isak Quinlan",
+    "team": "RID",
+    "opp": "WES",
+    "sub": "WES @ RID",
+    "title": "Isak Quinlan over 1.5 shots",
+    "side": "over",
+    "prob": 0.7079333333333333,
+    "tier": "Elite",
+    "line": 1.5,
+    "avg": 1.9090909090909092,
+    "fair": "−242",
+    "bookPrice": null,
+    "why": [
+     "Season 1.9 shots a game; the model expects 2.46 tonight",
+     "19.9 min a night · 6.5 shots per 60",
+     "WES allow 33.8 shots a game vs league 30.4"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021440",
+    "player": 8470700,
+    "name": "Aleksi Dahlin II",
+    "team": "ELM",
+    "opp": "EAS",
+    "sub": "ELM @ EAS",
+    "title": "Aleksi Dahlin II over 1.5 shots",
+    "side": "over",
+    "prob": 0.6708666666666666,
+    "tier": "All-Star",
+    "line": 1.5,
+    "avg": 1.5833333333333333,
+    "fair": "−204",
+    "bookPrice": null,
+    "why": [
+     "Season 1.6 shots a game; the model expects 2.32 tonight",
+     "17.2 min a night · 7.2 shots per 60",
+     "game total 6.68 goals vs league 6.12"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021438",
+    "player": 8470413,
+    "name": "Nils Quinlan",
+    "team": "RID",
+    "opp": "WES",
+    "sub": "WES @ RID",
+    "title": "Nils Quinlan over 1.5 shots",
+    "side": "over",
+    "prob": 0.6602666666666667,
+    "tier": "All-Star",
+    "line": 1.5,
+    "avg": 1.7,
+    "fair": "−194",
+    "bookPrice": null,
+    "why": [
+     "Season 1.7 shots a game; the model expects 2.28 tonight",
+     "16.1 min a night · 7.3 shots per 60",
+     "WES allow 33.8 shots a game vs league 30.4"
+    ]
+   },
+   {
+    "kind": "sog",
+    "market": "sog",
+    "game": "2026021438",
+    "player": 8470412,
+    "name": "Mikko Quinlan",
+    "team": "RID",
+    "opp": "WES",
+    "sub": "WES @ RID",
+    "title": "Mikko Quinlan over 1.5 shots",
+    "side": "over",
+    "prob": 0.6529333333333334,
+    "tier": "All-Star",
+    "line": 1.5,
+    "avg": 1.8181818181818181,
+    "fair": "−188",
+    "bookPrice": null,
+    "why": [
+     "Season 1.8 shots a game; the model expects 2.24 tonight",
+     "16.8 min a night · 7.0 shots per 60",
+     "WES allow 33.8 shots a game vs league 30.4"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021440",
+    "player": 8470714,
+    "name": "Owen Dahlin II",
+    "team": "ELM",
+    "opp": "EAS",
+    "pos": "D",
+    "sub": "ELM @ EAS",
+    "title": "Owen Dahlin II anytime goal",
+    "prob": 0.1218,
+    "base": 0.35286477291095064,
+    "tier": null,
+    "count": 3,
+    "signals": [
+     {
+      "key": "finisher",
+      "icon": "🏒",
+      "label": "Finisher",
+      "detail": "7.1% vs 5.4% for his position"
+     },
+     {
+      "key": "leaky",
+      "icon": "🚪",
+      "label": "Leaky defense",
+      "detail": "opponent allows 33.0 shots vs league 30.4"
+     },
+     {
+      "key": "highEvent",
+      "icon": "💥",
+      "label": "High-event game",
+      "detail": "model total 6.68 vs league 6.12"
+     }
+    ],
+    "areas": {
+     "workload": false,
+     "matchup": true,
+     "form": false
+    },
+    "fair": "+721",
+    "bookPrice": null,
+    "sharp": false,
+    "risk": true,
+    "flags": [
+     {
+      "key": "belowSeason",
+      "text": "the model has 12%, below the 35% his season rate says"
+     },
+     {
+      "key": "noWorkload",
+      "text": "workload signals off: fewer shots or minutes than a lead scorer"
+     },
+     {
+      "key": "noForm",
+      "text": "no hot-form signal"
+     }
+    ],
+    "marketWarn": null,
+    "why": [
+     "game total 6.68 goals vs league 6.12",
+     "EAS allow 33 shots a game vs league 30.4"
+    ],
+    "whyDown": [
+     "shooting 38.1% this season (8 on 21); the model uses 7.1%, since finishing evens out",
+     "Teuvo Eklund 90.7% save rate vs league 90.3% (projected starter)",
+     "1.6 expected shots vs his 1.8 a game"
+    ],
+    "last10": [
+     {
+      "date": "2026-10-31",
+      "opp": "DUN",
+      "toi": 19.5,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-28",
+      "opp": "OAK",
+      "toi": 18.4,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-27",
+      "opp": "EAS",
+      "toi": 17.5,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-26",
+      "opp": "NOR",
+      "toi": 16.2,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "VAL",
+      "toi": 20.8,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "JUN",
+      "toi": 15.3,
+      "shots": 0,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "FOX",
+      "toi": 19,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "HAR",
+      "toi": 19.2,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-16",
+      "opp": "FAI",
+      "toi": 18.9,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-13",
+      "opp": "STO",
+      "toi": 16.7,
+      "shots": 1,
+      "goals": 1
+     }
+    ],
+    "season": {
+     "gp": 12,
+     "goals": 8,
+     "shots": 21,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 18.095000000000002
+    }
+   },
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021440",
+    "player": 8470106,
+    "name": "Gage Eklund",
+    "team": "EAS",
+    "opp": "ELM",
+    "pos": "F",
+    "sub": "ELM @ EAS",
+    "title": "Gage Eklund anytime goal",
+    "prob": 0.2434,
+    "base": 0.3520877445146494,
+    "tier": "Value",
+    "count": 4,
+    "signals": [
+     {
+      "key": "finisher",
+      "icon": "🏒",
+      "label": "Finisher",
+      "detail": "14.5% vs 11.3% for his position"
+     },
+     {
+      "key": "hot",
+      "icon": "🔥",
+      "label": "Hot form",
+      "detail": "5 G, 3.4 shots a game in his last 5"
+     },
+     {
+      "key": "softGoalie",
+      "icon": "🥅",
+      "label": "Soft goalie",
+      "detail": "opposing starter 89.8% vs league 90.2%"
+     },
+     {
+      "key": "highEvent",
+      "icon": "💥",
+      "label": "High-event game",
+      "detail": "model total 6.68 vs league 6.12"
+     }
+    ],
+    "areas": {
+     "workload": false,
+     "matchup": true,
+     "form": true
+    },
+    "fair": "+311",
+    "bookPrice": null,
+    "sharp": false,
+    "risk": true,
+    "flags": [
+     {
+      "key": "belowSeason",
+      "text": "the model has 24%, below the 35% his season rate says"
+     },
+     {
+      "key": "noWorkload",
+      "text": "workload signals off: fewer shots or minutes than a lead scorer"
+     }
+    ],
+    "marketWarn": null,
+    "why": [
+     "Sami Dahlin II 89.8% save rate vs league 90.3% (projected starter)",
+     "game total 6.68 goals vs league 6.12"
+    ],
+    "whyDown": [
+     "shooting 22.6% this season (7 on 31); the model uses 14.5%, since finishing evens out",
+     "1.8 expected shots vs his 2.6 a game"
+    ],
+    "last10": [
+     {
+      "date": "2026-11-01",
+      "opp": "DUN",
+      "toi": 10.4,
+      "shots": 7,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-27",
+      "opp": "ELM",
+      "toi": 10.6,
+      "shots": 3,
+      "goals": 3
+     },
+     {
+      "date": "2026-10-25",
+      "opp": "WES",
+      "toi": 11.7,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-23",
+      "opp": "UNI",
+      "toi": 11.9,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-21",
+      "opp": "LAK",
+      "toi": 11.3,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-17",
+      "opp": "TIM",
+      "toi": 11.2,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-15",
+      "opp": "ZEN",
+      "toi": 11.5,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-14",
+      "opp": "MAP",
+      "toi": 13.8,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-12",
+      "opp": "GRA",
+      "toi": 11.1,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-11",
+      "opp": "BAY",
+      "toi": 12.6,
+      "shots": 0,
+      "goals": 0
+     }
+    ],
+    "season": {
+     "gp": 12,
+     "goals": 7,
+     "shots": 31,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 11.844166666666668
+    }
+   },
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021441",
+    "player": 8470291,
+    "name": "Quinn Lindqvist",
+    "team": "MAP",
+    "opp": "PIN",
+    "pos": "F",
+    "sub": "PIN @ MAP",
+    "title": "Quinn Lindqvist anytime goal",
+    "prob": 0.20346666666666666,
+    "base": 0.31003272573090035,
+    "tier": null,
+    "count": 1,
+    "signals": [
+     {
+      "key": "tired",
+      "icon": "😴",
+      "label": "Tired opponent",
+      "detail": "opponent played yesterday"
+     }
+    ],
+    "areas": {
+     "workload": false,
+     "matchup": false,
+     "form": false
+    },
+    "fair": "+391",
+    "bookPrice": null,
+    "sharp": false,
+    "risk": true,
+    "flags": [
+     {
+      "key": "belowSeason",
+      "text": "the model has 20%, below the 31% his season rate says"
+     },
+     {
+      "key": "noMatchup",
+      "text": "no matchup edge: the opposing goalie and defense are average or better"
+     },
+     {
+      "key": "noWorkload",
+      "text": "workload signals off: fewer shots or minutes than a lead scorer"
+     },
+     {
+      "key": "noForm",
+      "text": "no hot-form signal"
+     }
+    ],
+    "marketWarn": null,
+    "why": [
+     "2.0 expected shots vs his 1.9 a game"
+    ],
+    "whyDown": [
+     "shooting 26.3% this season (5 on 19); the model uses 12.0%, since finishing evens out",
+     "PIN allow 28 shots a game vs league 30.4",
+     "game total 5.66 goals vs league 6.12"
+    ],
+    "last10": [
+     {
+      "date": "2026-11-02",
+      "opp": "OAK",
+      "toi": 16.2,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-26",
+      "opp": "QUA",
+      "toi": 18.1,
+      "shots": 0,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-23",
+      "opp": "AUR",
+      "toi": 16.5,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "BRO",
+      "toi": 14.3,
+      "shots": 0,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "STO",
+      "toi": 17.6,
+      "shots": 4,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-17",
+      "opp": "WES",
+      "toi": 16.6,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-14",
+      "opp": "EAS",
+      "toi": 20.5,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-12",
+      "opp": "DUN",
+      "toi": 16.1,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-11",
+      "opp": "DRI",
+      "toi": 17.4,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-09",
+      "opp": "KIN",
+      "toi": 18,
+      "shots": 2,
+      "goals": 0
+     }
+    ],
+    "season": {
+     "gp": 10,
+     "goals": 5,
+     "shots": 19,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 17.136000000000003
+    }
+   },
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021438",
+    "player": 8470531,
+    "name": "Gage Vatanen",
+    "team": "WES",
+    "opp": "RID",
+    "pos": "F",
+    "sub": "WES @ RID",
+    "title": "Gage Vatanen anytime goal",
+    "prob": 0.21166666666666667,
+    "base": 0.31003272573090035,
+    "tier": null,
+    "count": 0,
+    "signals": [],
+    "areas": {
+     "workload": false,
+     "matchup": false,
+     "form": false
+    },
+    "fair": "+372",
+    "bookPrice": null,
+    "sharp": false,
+    "risk": true,
+    "flags": [
+     {
+      "key": "belowSeason",
+      "text": "the model has 21%, below the 31% his season rate says"
+     },
+     {
+      "key": "noMatchup",
+      "text": "no matchup edge: the opposing goalie and defense are average or better"
+     },
+     {
+      "key": "noWorkload",
+      "text": "workload signals off: fewer shots or minutes than a lead scorer"
+     },
+     {
+      "key": "noForm",
+      "text": "no hot-form signal"
+     }
+    ],
+    "marketWarn": null,
+    "why": [
+     "RID allow 31.5 shots a game vs league 30.4"
+    ],
+    "whyDown": [
+     "shooting 19.2% this season (5 on 26); the model uses 12.4%, since finishing evens out",
+     "Filip Rantanen 91.5% save rate vs league 90.3% (projected starter)",
+     "2.1 expected shots vs his 2.6 a game"
+    ],
+    "last10": [
+     {
+      "date": "2026-11-02",
+      "opp": "YAR",
+      "toi": 16.4,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-31",
+      "opp": "ZEN",
+      "toi": 15.1,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-29",
+      "opp": "OAK",
+      "toi": 16.4,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-27",
+      "opp": "YAR",
+      "toi": 14.7,
+      "shots": 4,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-25",
+      "opp": "EAS",
+      "toi": 16,
+      "shots": 3,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "PIN",
+      "toi": 17.9,
+      "shots": 3,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "QUA",
+      "toi": 17.8,
+      "shots": 1,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-17",
+      "opp": "MAP",
+      "toi": 17.6,
+      "shots": 5,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-15",
+      "opp": "HAR",
+      "toi": 15.7,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-07",
+      "opp": "BAY",
+      "toi": 16.4,
+      "shots": 3,
+      "goals": 1
+     }
+    ],
+    "season": {
+     "gp": 10,
+     "goals": 5,
+     "shots": 26,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 16.387
+    }
+   },
+   {
+    "kind": "goal",
+    "market": "goal",
+    "game": "2026021438",
+    "player": 8470533,
+    "name": "Isak Vatanen",
+    "team": "WES",
+    "opp": "RID",
+    "pos": "F",
+    "sub": "WES @ RID",
+    "title": "Isak Vatanen anytime goal",
+    "prob": 0.199,
+    "base": 0.2964236977281931,
+    "tier": null,
+    "count": 0,
+    "signals": [],
+    "areas": {
+     "workload": false,
+     "matchup": false,
+     "form": false
+    },
+    "fair": "+403",
+    "bookPrice": null,
+    "sharp": false,
+    "risk": true,
+    "flags": [
+     {
+      "key": "belowSeason",
+      "text": "the model has 20%, below the 30% his season rate says"
+     },
+     {
+      "key": "noMatchup",
+      "text": "no matchup edge: the opposing goalie and defense are average or better"
+     },
+     {
+      "key": "noWorkload",
+      "text": "workload signals off: fewer shots or minutes than a lead scorer"
+     },
+     {
+      "key": "noForm",
+      "text": "no hot-form signal"
+     }
+    ],
+    "marketWarn": null,
+    "why": [
+     "RID allow 31.5 shots a game vs league 30.4"
+    ],
+    "whyDown": [
+     "shooting 20.8% this season (5 on 24); the model uses 12.3%, since finishing evens out",
+     "Filip Rantanen 91.5% save rate vs league 90.3% (projected starter)",
+     "2.0 expected shots vs his 2.2 a game"
+    ],
+    "last10": [
+     {
+      "date": "2026-11-02",
+      "opp": "YAR",
+      "toi": 17.7,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-31",
+      "opp": "ZEN",
+      "toi": 15.2,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-30",
+      "opp": "PIN",
+      "toi": 14.5,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-29",
+      "opp": "OAK",
+      "toi": 18.6,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-25",
+      "opp": "EAS",
+      "toi": 18.7,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-19",
+      "opp": "QUA",
+      "toi": 16.3,
+      "shots": 2,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-18",
+      "opp": "NOR",
+      "toi": 17.6,
+      "shots": 2,
+      "goals": 1
+     },
+     {
+      "date": "2026-10-17",
+      "opp": "MAP",
+      "toi": 16.7,
+      "shots": 3,
+      "goals": 2
+     },
+     {
+      "date": "2026-10-15",
+      "opp": "HAR",
+      "toi": 15.7,
+      "shots": 1,
+      "goals": 0
+     },
+     {
+      "date": "2026-10-11",
+      "opp": "OAK",
+      "toi": 15.7,
+      "shots": 4,
+      "goals": 1
+     }
+    ],
+    "season": {
+     "gp": 11,
+     "goals": 5,
+     "shots": 24,
+     "assists": 0,
+     "ppg": 0,
+     "toi": 16.721818181818183
+    }
+   }
+  ],
+  "record": {
+   "sharp": {
+    "latest": null
+   },
+   "scorers": {
+    "latest": null
+   },
+   "saves": {
+    "latest": null
+   },
+   "sog": {
+    "latest": null
+   },
+   "risks": {
+    "latest": null
+   }
+  },
+  "latestDays": null,
+  "lock": {
+   "state": "off"
+  }
+ },
+ "sections": {
+  "anytime": {
+   "mode": "model",
+   "summary": "The model's strongest anytime goalscorer plays. Paste prices to rank by value instead.",
+   "items": [
+    {
+     "game": "2026021440",
+     "market": "goal",
+     "player": 8470697,
+     "kind": "anytime",
+     "badge": "Elite",
+     "count": 6,
+     "title": "Wyatt Carlsson II anytime goal",
+     "sub": "ELM @ EAS",
+     "prob": 0.4514666666666667,
+     "fairOdds": "+122",
+     "book": null,
+     "reasons": [
+      "3.3 expected shots (10.6 per 60 × 18.7 min)",
+      "Shooting 16.0% regressed; 12 G on 47 shots in 12 GP",
+      "EAS allow 33 shots/game; Teuvo Eklund 90.7% (projected)",
+      "Last 10: 10 G, 37 shots"
+     ]
+    },
+    {
+     "game": "2026021442",
+     "market": "goal",
+     "player": 8470312,
+     "kind": "anytime",
+     "badge": "All-Star",
+     "count": 5,
+     "title": "Mikko Makar anytime goal",
+     "sub": "NOR @ FOX",
+     "prob": 0.4494,
+     "fairOdds": "+123",
+     "book": null,
+     "reasons": [
+      "3.1 expected shots (9.6 per 60 × 19.2 min)",
+      "Shooting 16.1% regressed; 12 G on 44 shots in 13 GP",
+      "FOX allow 33.3 shots/game; Rasmus Eklund II 90.0% (projected)",
+      "Last 10: 7 G, 28 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "goal",
+     "player": 8470384,
+     "kind": "anytime",
+     "badge": null,
+     "count": 2,
+     "title": "Jesper Pettersson anytime goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.3814666666666667,
+     "fairOdds": "+162",
+     "book": null,
+     "reasons": [
+      "3.6 expected shots (10.7 per 60 × 20.2 min)",
+      "Shooting 12.7% regressed; 5 G on 41 shots in 9 GP",
+      "LAK allow 30.6 shots/game; Liam Lindqvist 90.5% (projected)",
+      "Last 10: 6 G, 45 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "goal",
+     "player": 8470265,
+     "kind": "anytime",
+     "badge": "Value",
+     "count": 4,
+     "title": "Pavel Kaprizov anytime goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.30466666666666664,
+     "fairOdds": "+228",
+     "book": null,
+     "reasons": [
+      "2.4 expected shots (7.6 per 60 × 19.0 min)",
+      "Shooting 14.9% regressed; 1 G on 19 shots in 7 GP",
+      "QUA allow 30.4 shots/game; Gage Quinlan 89.9% (projected)",
+      "Last 10: 1 G, 22 shots"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "goal",
+     "player": 8470410,
+     "kind": "anytime",
+     "badge": "Value",
+     "count": 4,
+     "title": "Kasper Quinlan anytime goal",
+     "sub": "WES @ RID",
+     "prob": 0.2876666666666667,
+     "fairOdds": "+248",
+     "book": null,
+     "reasons": [
+      "3.2 expected shots (10.2 per 60 × 19.0 min)",
+      "Shooting 8.9% regressed; 5 G on 49 shots in 12 GP",
+      "WES allow 33.8 shots/game; Brody Wennberg 90.3% (projected)",
+      "Last 10: 3 G, 42 shots"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "goal",
+     "player": 8470579,
+     "kind": "anytime",
+     "badge": null,
+     "count": 1,
+     "title": "Elias Yakupov anytime goal",
+     "sub": "YAR @ ZEN",
+     "prob": 0.28346666666666664,
+     "fairOdds": "+253",
+     "book": null,
+     "reasons": [
+      "2.9 expected shots (10.7 per 60 × 16.2 min)",
+      "Shooting 11.1% regressed; 6 G on 44 shots in 11 GP",
+      "YAR allow 29.3 shots/game; Zach Wennberg 90.3% (projected)",
+      "Last 10: 6 G, 40 shots"
+     ]
+    },
+    {
+     "game": "2026021442",
+     "market": "goal",
+     "player": 8470319,
+     "kind": "anytime",
+     "badge": null,
+     "count": 3,
+     "title": "Teuvo Makar anytime goal",
+     "sub": "NOR @ FOX",
+     "prob": 0.2783333333333333,
+     "fairOdds": "+259",
+     "book": null,
+     "reasons": [
+      "2.0 expected shots (8.6 per 60 × 13.7 min)",
+      "Shooting 14.3% regressed; 5 G on 25 shots in 11 GP",
+      "FOX allow 33.3 shots/game; Rasmus Eklund II 90.0% (projected)",
+      "Last 10: 4 G, 22 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "goal",
+     "player": 8470266,
+     "kind": "anytime",
+     "badge": "Value",
+     "count": 4,
+     "title": "Quinn Kaprizov anytime goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.2776666666666667,
+     "fairOdds": "+260",
+     "book": null,
+     "reasons": [
+      "2.3 expected shots (7.4 per 60 × 18.5 min)",
+      "Shooting 13.8% regressed; 1 G on 13 shots in 7 GP",
+      "QUA allow 30.4 shots/game; Gage Quinlan 89.9% (projected)",
+      "Last 10: 1 G, 18 shots"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "goal",
+     "player": 8470580,
+     "kind": "anytime",
+     "badge": null,
+     "count": 1,
+     "title": "Filip Yakupov anytime goal",
+     "sub": "YAR @ ZEN",
+     "prob": 0.263,
+     "fairOdds": "+280",
+     "book": null,
+     "reasons": [
+      "2.2 expected shots (8.0 per 60 × 16.3 min)",
+      "Shooting 13.6% regressed; 1 G on 25 shots in 10 GP",
+      "YAR allow 29.3 shots/game; Zach Wennberg 90.3% (projected)",
+      "Last 10: 1 G, 25 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "goal",
+     "player": 8470386,
+     "kind": "anytime",
+     "badge": null,
+     "count": 1,
+     "title": "Liam Pettersson anytime goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.26166666666666666,
+     "fairOdds": "+282",
+     "book": null,
+     "reasons": [
+      "2.2 expected shots (7.0 per 60 × 19.2 min)",
+      "Shooting 12.7% regressed; 4 G on 17 shots in 9 GP",
+      "LAK allow 30.6 shots/game; Liam Lindqvist 90.5% (projected)",
+      "Last 10: 5 G, 19 shots"
+     ]
+    }
+   ]
+  },
+  "first": {
+   "mode": "model",
+   "summary": "The model's strongest first goalscorer plays. Paste prices to rank by value instead.",
+   "items": [
+    {
+     "game": "2026021442",
+     "market": "first",
+     "player": 8470312,
+     "kind": "first",
+     "badge": "All-Star",
+     "count": 5,
+     "title": "Mikko Makar first goal",
+     "sub": "NOR @ FOX",
+     "prob": 0.0928,
+     "fairOdds": "+978",
+     "book": null,
+     "reasons": [
+      "3.1 expected shots (9.6 per 60 × 19.2 min)",
+      "Shooting 16.1% regressed; 12 G on 44 shots in 13 GP",
+      "FOX allow 33.3 shots/game; Rasmus Eklund II 90.0% (projected)",
+      "Last 10: 7 G, 28 shots"
+     ]
+    },
+    {
+     "game": "2026021440",
+     "market": "first",
+     "player": 8470697,
+     "kind": "first",
+     "badge": "Elite",
+     "count": 6,
+     "title": "Wyatt Carlsson II first goal",
+     "sub": "ELM @ EAS",
+     "prob": 0.09086666666666667,
+     "fairOdds": "+1001",
+     "book": null,
+     "reasons": [
+      "3.3 expected shots (10.6 per 60 × 18.7 min)",
+      "Shooting 16.0% regressed; 12 G on 47 shots in 12 GP",
+      "EAS allow 33 shots/game; Teuvo Eklund 90.7% (projected)",
+      "Last 10: 10 G, 37 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "first",
+     "player": 8470384,
+     "kind": "first",
+     "badge": null,
+     "count": 2,
+     "title": "Jesper Pettersson first goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.081,
+     "fairOdds": "+1135",
+     "book": null,
+     "reasons": [
+      "3.6 expected shots (10.7 per 60 × 20.2 min)",
+      "Shooting 12.7% regressed; 5 G on 41 shots in 9 GP",
+      "LAK allow 30.6 shots/game; Liam Lindqvist 90.5% (projected)",
+      "Last 10: 6 G, 45 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "first",
+     "player": 8470265,
+     "kind": "first",
+     "badge": "Value",
+     "count": 4,
+     "title": "Pavel Kaprizov first goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.0592,
+     "fairOdds": "+1589",
+     "book": null,
+     "reasons": [
+      "2.4 expected shots (7.6 per 60 × 19.0 min)",
+      "Shooting 14.9% regressed; 1 G on 19 shots in 7 GP",
+      "QUA allow 30.4 shots/game; Gage Quinlan 89.9% (projected)",
+      "Last 10: 1 G, 22 shots"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "first",
+     "player": 8470410,
+     "kind": "first",
+     "badge": "Value",
+     "count": 4,
+     "title": "Kasper Quinlan first goal",
+     "sub": "WES @ RID",
+     "prob": 0.0578,
+     "fairOdds": "+1630",
+     "book": null,
+     "reasons": [
+      "3.2 expected shots (10.2 per 60 × 19.0 min)",
+      "Shooting 8.9% regressed; 5 G on 49 shots in 12 GP",
+      "WES allow 33.8 shots/game; Brody Wennberg 90.3% (projected)",
+      "Last 10: 3 G, 42 shots"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "first",
+     "player": 8470365,
+     "kind": "first",
+     "badge": null,
+     "count": 3,
+     "title": "Pavel Olofsson first goal",
+     "sub": "PIN @ MAP",
+     "prob": 0.054933333333333334,
+     "fairOdds": "+1720",
+     "book": null,
+     "reasons": [
+      "2.1 expected shots (7.7 per 60 × 16.1 min)",
+      "Shooting 13.6% regressed; 6 G on 30 shots in 14 GP",
+      "MAP allow 33.3 shots/game; Liam Makar 90.6% (projected)",
+      "Last 10: 4 G, 19 shots"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "first",
+     "player": 8470579,
+     "kind": "first",
+     "badge": null,
+     "count": 1,
+     "title": "Elias Yakupov first goal",
+     "sub": "YAR @ ZEN",
+     "prob": 0.05433333333333333,
+     "fairOdds": "+1740",
+     "book": null,
+     "reasons": [
+      "2.9 expected shots (10.7 per 60 × 16.2 min)",
+      "Shooting 11.1% regressed; 6 G on 44 shots in 11 GP",
+      "YAR allow 29.3 shots/game; Zach Wennberg 90.3% (projected)",
+      "Last 10: 6 G, 40 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "first",
+     "player": 8470266,
+     "kind": "first",
+     "badge": "Value",
+     "count": 4,
+     "title": "Quinn Kaprizov first goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.051666666666666666,
+     "fairOdds": "+1835",
+     "book": null,
+     "reasons": [
+      "2.3 expected shots (7.4 per 60 × 18.5 min)",
+      "Shooting 13.8% regressed; 1 G on 13 shots in 7 GP",
+      "QUA allow 30.4 shots/game; Gage Quinlan 89.9% (projected)",
+      "Last 10: 1 G, 18 shots"
+     ]
+    },
+    {
+     "game": "2026021442",
+     "market": "first",
+     "player": 8470319,
+     "kind": "first",
+     "badge": null,
+     "count": 3,
+     "title": "Teuvo Makar first goal",
+     "sub": "NOR @ FOX",
+     "prob": 0.051133333333333336,
+     "fairOdds": "+1856",
+     "book": null,
+     "reasons": [
+      "2.0 expected shots (8.6 per 60 × 13.7 min)",
+      "Shooting 14.3% regressed; 5 G on 25 shots in 11 GP",
+      "FOX allow 33.3 shots/game; Rasmus Eklund II 90.0% (projected)",
+      "Last 10: 4 G, 22 shots"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "first",
+     "player": 8470386,
+     "kind": "first",
+     "badge": null,
+     "count": 1,
+     "title": "Liam Pettersson first goal",
+     "sub": "LAK @ QUA",
+     "prob": 0.050666666666666665,
+     "fairOdds": "+1874",
+     "book": null,
+     "reasons": [
+      "2.2 expected shots (7.0 per 60 × 19.2 min)",
+      "Shooting 12.7% regressed; 4 G on 17 shots in 9 GP",
+      "LAK allow 30.6 shots/game; Liam Lindqvist 90.5% (projected)",
+      "Last 10: 5 G, 19 shots"
+     ]
+    }
+   ]
+  },
+  "sog": {
+   "mode": "model",
+   "summary": "The model's biggest shots-on-goal leans against each player's season average. Paste real lines on this tab to price them.",
+   "items": [
+    {
+     "game": "2026021439",
+     "market": "sog",
+     "player": 8470579,
+     "side": "under",
+     "line": 4.5,
+     "proxy": 4,
+     "kind": "sog",
+     "badge": null,
+     "count": 1,
+     "title": "Elias Yakupov under 4.5 shots",
+     "sub": "YAR @ ZEN",
+     "prob": 0.8295333333333333,
+     "fairOdds": "−487",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (4); paste the real line for a price comparison",
+      "2.9 expected shots (10.7 per 60 × 16.2 min)",
+      "Shooting 11.1% regressed; 6 G on 44 shots in 11 GP",
+      "YAR allow 29.3 shots/game; Zach Wennberg 90.3% (projected)",
+      "Last 10: 6 G, 40 shots"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "sog",
+     "player": 8470295,
+     "side": "under",
+     "line": 2.5,
+     "proxy": 2.09,
+     "kind": "sog",
+     "badge": null,
+     "count": 1,
+     "title": "Urho Lindqvist under 2.5 shots",
+     "sub": "PIN @ MAP",
+     "prob": 0.7682666666666667,
+     "fairOdds": "−332",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (2.09); paste the real line for a price comparison",
+      "1.7 expected shots (7.7 per 60 × 13.5 min)",
+      "Shooting 8.6% regressed; 1 G on 23 shots in 11 GP",
+      "PIN allow 28 shots/game; Isak Pettersson 90.4% (projected)",
+      "Last 10: 1 G, 23 shots"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "sog",
+     "player": 8470368,
+     "side": "under",
+     "line": 3.5,
+     "proxy": 3,
+     "kind": "sog",
+     "badge": null,
+     "count": 2,
+     "title": "Sami Olofsson under 3.5 shots",
+     "sub": "PIN @ MAP",
+     "prob": 0.7681333333333333,
+     "fairOdds": "−331",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (3); paste the real line for a price comparison",
+      "2.2 expected shots (10.0 per 60 × 13.3 min)",
+      "Shooting 10.9% regressed; 5 G on 45 shots in 15 GP",
+      "MAP allow 33.3 shots/game; Liam Makar 90.6% (projected)",
+      "Last 10: 0 G, 20 shots"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "sog",
+     "player": 8470294,
+     "side": "under",
+     "line": 2.5,
+     "proxy": 2.09,
+     "kind": "sog",
+     "badge": null,
+     "count": 1,
+     "title": "Teuvo Lindqvist under 2.5 shots",
+     "sub": "PIN @ MAP",
+     "prob": 0.7676,
+     "fairOdds": "−330",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (2.09); paste the real line for a price comparison",
+      "1.7 expected shots (7.9 per 60 × 13.0 min)",
+      "Shooting 10.0% regressed; 0 G on 23 shots in 11 GP",
+      "PIN allow 28 shots/game; Isak Pettersson 90.4% (projected)",
+      "Last 10: 0 G, 20 shots"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "sog",
+     "player": 8470546,
+     "side": "under",
+     "line": 2.5,
+     "proxy": 2,
+     "kind": "sog",
+     "badge": null,
+     "count": 0,
+     "title": "Viktor Vatanen under 2.5 shots",
+     "sub": "WES @ RID",
+     "prob": 0.7612666666666666,
+     "fairOdds": "−319",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (2); paste the real line for a price comparison",
+      "1.7 expected shots (5.7 per 60 × 17.6 min)",
+      "Shooting 5.8% regressed; 1 G on 24 shots in 12 GP",
+      "RID allow 31.5 shots/game; Filip Rantanen 91.5% (projected)",
+      "Last 10: 1 G, 22 shots"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "sog",
+     "player": 8470542,
+     "side": "under",
+     "line": 3.5,
+     "proxy": 3,
+     "kind": "sog",
+     "badge": null,
+     "count": 0,
+     "title": "Rasmus Vatanen under 3.5 shots",
+     "sub": "WES @ RID",
+     "prob": 0.7526,
+     "fairOdds": "−304",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (3); paste the real line for a price comparison",
+      "2.5 expected shots (6.5 per 60 × 22.9 min)",
+      "Shooting 5.3% regressed; 2 G on 39 shots in 13 GP",
+      "RID allow 31.5 shots/game; Filip Rantanen 91.5% (projected)",
+      "Last 10: 1 G, 35 shots"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "sog",
+     "player": 8470379,
+     "side": "under",
+     "line": 2.5,
+     "proxy": 2.25,
+     "kind": "sog",
+     "badge": null,
+     "count": 2,
+     "title": "Elias Pettersson under 2.5 shots",
+     "sub": "PIN @ MAP",
+     "prob": 0.7351333333333333,
+     "fairOdds": "−278",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (2.25); paste the real line for a price comparison",
+      "1.6 expected shots (6.2 per 60 × 15.8 min)",
+      "Shooting 5.1% regressed; 1 G on 27 shots in 12 GP",
+      "MAP allow 33.3 shots/game; Liam Makar 90.6% (projected)",
+      "Last 10: 1 G, 25 shots"
+     ]
+    },
+    {
+     "game": "2026021440",
+     "market": "sog",
+     "player": 8470106,
+     "side": "under",
+     "line": 2.5,
+     "proxy": 2.58,
+     "kind": "sog",
+     "badge": null,
+     "count": 4,
+     "title": "Gage Eklund under 2.5 shots",
+     "sub": "ELM @ EAS",
+     "prob": 0.7276666666666667,
+     "fairOdds": "−267",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (2.58); paste the real line for a price comparison",
+      "1.8 expected shots (9.2 per 60 × 11.6 min)",
+      "Shooting 14.5% regressed; 7 G on 31 shots in 12 GP",
+      "ELM allow 29.9 shots/game; Sami Dahlin II 89.8% (projected)",
+      "Last 10: 6 G, 24 shots"
+     ]
+    }
+   ]
+  },
+  "saves": {
+   "mode": "model",
+   "summary": "The model's biggest goalie saves leans against each player's season average. Paste real lines on this tab to price them.",
+   "items": [
+    {
+     "game": "2026021442",
+     "market": "saves",
+     "team": "home",
+     "side": "under",
+     "line": 32.5,
+     "proxy": 32.6,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Rasmus Eklund II under 32.5 saves",
+     "sub": "NOR @ FOX",
+     "prob": 0.7956,
+     "fairOdds": "−389",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (32.6); paste the real line for a price comparison",
+      "Projected 30.7 shots against: NOR take 29.9/game, FOX allow 33.3",
+      "Save % 90.0 regressed; 87.6 this season",
+      "Started 7 of the last 12"
+     ]
+    },
+    {
+     "game": "2026021440",
+     "market": "saves",
+     "team": "away",
+     "side": "over",
+     "line": 25.5,
+     "proxy": 25.2,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Sami Dahlin II over 25.5 saves",
+     "sub": "ELM @ EAS",
+     "prob": 0.7401333333333333,
+     "fairOdds": "−285",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (25.2); paste the real line for a price comparison",
+      "Projected 32.7 shots against: EAS take 32.8/game, ELM allow 29.9",
+      "Save % 89.8 regressed; 86.6 this season",
+      "Started 10 of the last 12, including the last game"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "saves",
+     "team": "home",
+     "side": "under",
+     "line": 32.5,
+     "proxy": 32.7,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Zach Yakupov under 32.5 saves",
+     "sub": "YAR @ ZEN",
+     "prob": 0.6905333333333333,
+     "fairOdds": "−223",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (32.7); paste the real line for a price comparison",
+      "Projected 32.3 shots against: YAR take 31.5/game, ZEN allow 32.6",
+      "Save % 90.0 regressed; 95.1 this season",
+      "Second night of a back-to-back: the backup usually starts"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "saves",
+     "team": "home",
+     "side": "under",
+     "line": 33.5,
+     "proxy": 33,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Liam Makar under 33.5 saves",
+     "sub": "PIN @ MAP",
+     "prob": 0.6698,
+     "fairOdds": "−203",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (33); paste the real line for a price comparison",
+      "Projected 33.6 shots against: PIN take 32.3/game, MAP allow 33.3",
+      "Save % 90.6 regressed; 90.2 this season",
+      "Second night of a back-to-back: the backup usually starts"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "saves",
+     "team": "away",
+     "side": "under",
+     "line": 29.5,
+     "proxy": 29.2,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Zach Wennberg under 29.5 saves",
+     "sub": "YAR @ ZEN",
+     "prob": 0.6586,
+     "fairOdds": "−193",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (29.2); paste the real line for a price comparison",
+      "Projected 29.9 shots against: ZEN take 30.3/game, YAR allow 29.3",
+      "Save % 90.3 regressed; 91.8 this season",
+      "Second night of a back-to-back: the backup usually starts"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "saves",
+     "team": "away",
+     "side": "under",
+     "line": 33.5,
+     "proxy": 33.7,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Brody Wennberg under 33.5 saves",
+     "sub": "WES @ RID",
+     "prob": 0.612,
+     "fairOdds": "−158",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (33.7); paste the real line for a price comparison",
+      "Projected 34.6 shots against: RID take 30.9/game, WES allow 33.8",
+      "Save % 90.3 regressed; 91.8 this season",
+      "Started 5 of the last 12"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "saves",
+     "team": "away",
+     "side": "over",
+     "line": 27.5,
+     "proxy": 27.6,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Liam Lindqvist over 27.5 saves",
+     "sub": "LAK @ QUA",
+     "prob": 0.5869333333333333,
+     "fairOdds": "−142",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (27.6); paste the real line for a price comparison",
+      "Projected 31.7 shots against: QUA take 30.8/game, LAK allow 30.6",
+      "Save % 90.5 regressed; 90.2 this season",
+      "Started 7 of the last 12"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "saves",
+     "team": "away",
+     "side": "over",
+     "line": 23.5,
+     "proxy": 23.7,
+     "kind": "saves",
+     "badge": null,
+     "count": null,
+     "title": "Isak Pettersson over 23.5 saves",
+     "sub": "PIN @ MAP",
+     "prob": 0.5822,
+     "fairOdds": "−139",
+     "book": null,
+     "reasons": [
+      "Line here is a stand-in from his season average (23.7); paste the real line for a price comparison",
+      "Projected 27.1 shots against: MAP take 28.3/game, PIN allow 28",
+      "Save % 90.4 regressed; 89.3 this season",
+      "Second night of a back-to-back: the backup usually starts"
+     ]
+    }
+   ]
+  },
+  "sides": {
+   "mode": "model",
+   "summary": "The model's strongest moneyline plays. Paste prices to rank by value instead.",
+   "items": [
+    {
+     "game": "2026021442",
+     "market": "ml",
+     "side": "away",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "NOR moneyline",
+     "sub": "NOR @ FOX",
+     "prob": 0.6288,
+     "fairOdds": "−169",
+     "book": null,
+     "reasons": [
+      "Shots for 29.9 vs FOX's 28.6; allowed 28.2 vs 33.3",
+      "Goalies: Kasper Nylander 90.3% vs Rasmus Eklund II 90.0%",
+      "Record 10-3-0 vs 3-7-0"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "ml",
+     "side": "home",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "RID moneyline",
+     "sub": "WES @ RID",
+     "prob": 0.6136666666666667,
+     "fairOdds": "−159",
+     "book": null,
+     "reasons": [
+      "Shots for 30.9 vs WES's 30.3; allowed 31.5 vs 33.8",
+      "Goalies: Filip Rantanen 91.5% vs Brody Wennberg 90.3%",
+      "Record 6-5-1 vs 5-7-1; home ice"
+     ]
+    },
+    {
+     "game": "2026021441",
+     "market": "ml",
+     "side": "away",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "PIN moneyline",
+     "sub": "PIN @ MAP",
+     "prob": 0.6136,
+     "fairOdds": "−159",
+     "book": null,
+     "reasons": [
+      "Shots for 32.3 vs MAP's 28.3; allowed 28 vs 33.3",
+      "Goalies: Isak Pettersson 90.4% vs Liam Makar 90.6%",
+      "Record 5-7-3 vs 4-5-2"
+     ]
+    },
+    {
+     "game": "2026021440",
+     "market": "ml",
+     "side": "home",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "EAS moneyline",
+     "sub": "ELM @ EAS",
+     "prob": 0.5358,
+     "fairOdds": "−115",
+     "book": null,
+     "reasons": [
+      "Shots for 32.8 vs ELM's 29.8; allowed 33 vs 29.9",
+      "Goalies: Teuvo Eklund 90.7% vs Sami Dahlin II 89.8%",
+      "Record 7-5-2 vs 7-5-0; home ice"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "ml",
+     "side": "away",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "YAR moneyline",
+     "sub": "YAR @ ZEN",
+     "prob": 0.5201333333333333,
+     "fairOdds": "−108",
+     "book": null,
+     "reasons": [
+      "Shots for 31.5 vs ZEN's 30.3; allowed 29.3 vs 32.6",
+      "Goalies: Zach Wennberg 90.3% vs Zach Yakupov 90.0%",
+      "Record 8-3-1 vs 7-2-2"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "ml",
+     "side": "home",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "QUA moneyline",
+     "sub": "LAK @ QUA",
+     "prob": 0.5158,
+     "fairOdds": "−107",
+     "book": null,
+     "reasons": [
+      "Shots for 30.8 vs LAK's 29.6; allowed 30.4 vs 30.6",
+      "Goalies: Gage Quinlan 89.9% vs Liam Lindqvist 90.5%",
+      "Record 6-4-0 vs 2-4-2; home ice"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "ml",
+     "side": "away",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "LAK moneyline",
+     "sub": "LAK @ QUA",
+     "prob": 0.4842,
+     "fairOdds": "+107",
+     "book": null,
+     "reasons": [
+      "Shots for 29.6 vs QUA's 30.8; allowed 30.6 vs 30.4",
+      "Goalies: Liam Lindqvist 90.5% vs Gage Quinlan 89.9%",
+      "Record 2-4-2 vs 6-4-0"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "ml",
+     "side": "home",
+     "kind": "sides",
+     "badge": null,
+     "count": null,
+     "title": "ZEN moneyline",
+     "sub": "YAR @ ZEN",
+     "prob": 0.47986666666666666,
+     "fairOdds": "+108",
+     "book": null,
+     "reasons": [
+      "Shots for 30.3 vs YAR's 31.5; allowed 32.6 vs 29.3",
+      "Goalies: Zach Yakupov 90.0% vs Zach Wennberg 90.3%",
+      "Record 7-2-2 vs 8-3-1; home ice"
+     ]
+    }
+   ]
+  },
+  "totals": {
+   "mode": "model",
+   "summary": "The model's strongest total plays. Paste prices to rank by value instead.",
+   "items": [
+    {
+     "game": "2026021441",
+     "market": "total",
+     "side": "under",
+     "line": 6.5,
+     "kind": "totals",
+     "badge": null,
+     "count": null,
+     "title": "Under 6.5 · PIN @ MAP",
+     "sub": "PIN @ MAP",
+     "prob": 0.6459333333333334,
+     "fairOdds": "−182",
+     "book": null,
+     "reasons": [
+      "Model total 5.66 goals; shots 27.5 – 34.5",
+      "Goalies: Liam Makar 90.6% vs Isak Pettersson 90.4%",
+      "Overtime 12% (shootout 6%)"
+     ]
+    },
+    {
+     "game": "2026021440",
+     "market": "total",
+     "side": "over",
+     "line": 5.5,
+     "kind": "totals",
+     "badge": null,
+     "count": null,
+     "title": "Over 5.5 · ELM @ EAS",
+     "sub": "ELM @ EAS",
+     "prob": 0.6416666666666667,
+     "fairOdds": "−179",
+     "book": null,
+     "reasons": [
+      "Model total 6.68 goals; shots 33.8 – 31.8",
+      "Goalies: Teuvo Eklund 90.7% vs Sami Dahlin II 89.8%",
+      "Overtime 11% (shootout 6%)"
+     ]
+    },
+    {
+     "game": "2026021442",
+     "market": "total",
+     "side": "over",
+     "line": 5.5,
+     "kind": "totals",
+     "badge": null,
+     "count": null,
+     "title": "Over 5.5 · NOR @ FOX",
+     "sub": "NOR @ FOX",
+     "prob": 0.5891333333333333,
+     "fairOdds": "−143",
+     "book": null,
+     "reasons": [
+      "Model total 6.35 goals; shots 28 – 31.8",
+      "Goalies: Rasmus Eklund II 90.0% vs Kasper Nylander 90.3%",
+      "Overtime 11% (shootout 6%)"
+     ]
+    },
+    {
+     "game": "2026021438",
+     "market": "total",
+     "side": "under",
+     "line": 6.5,
+     "kind": "totals",
+     "badge": null,
+     "count": null,
+     "title": "Under 6.5 · WES @ RID",
+     "sub": "WES @ RID",
+     "prob": 0.58,
+     "fairOdds": "−138",
+     "book": null,
+     "reasons": [
+      "Model total 6.07 goals; shots 35.7 – 31",
+      "Goalies: Filip Rantanen 91.5% vs Brody Wennberg 90.3%",
+      "Overtime 12% (shootout 6%)"
+     ]
+    },
+    {
+     "game": "2026021443",
+     "market": "total",
+     "side": "under",
+     "line": 6.5,
+     "kind": "totals",
+     "badge": null,
+     "count": null,
+     "title": "Under 6.5 · LAK @ QUA",
+     "sub": "LAK @ QUA",
+     "prob": 0.5742,
+     "fairOdds": "−135",
+     "book": null,
+     "reasons": [
+      "Model total 6.09 goals; shots 32.5 – 29.2",
+      "Goalies: Gage Quinlan 89.9% vs Liam Lindqvist 90.5%",
+      "Overtime 12% (shootout 6%)"
+     ]
+    },
+    {
+     "game": "2026021439",
+     "market": "total",
+     "side": "under",
+     "line": 6.5,
+     "kind": "totals",
+     "badge": null,
+     "count": null,
+     "title": "Under 6.5 · YAR @ ZEN",
+     "sub": "YAR @ ZEN",
+     "prob": 0.5636,
+     "fairOdds": "−129",
+     "book": null,
+     "reasons": [
+      "Model total 6.18 goals; shots 30.6 – 33.1",
+      "Goalies: Zach Yakupov 90.0% vs Zach Wennberg 90.3%",
+      "Overtime 12% (shootout 6%)"
+     ]
+    }
+   ]
+  }
+ },
+ "sgp": [
+  {
+   "game": "2026021443",
+   "matchup": "LAK @ QUA",
+   "legs": [
+    {
+     "game": "2026021443",
+     "market": "ml",
+     "side": "home",
+     "dec": null,
+     "prob": 0.5158,
+     "title": "QUA moneyline"
+    },
+    {
+     "game": "2026021443",
+     "market": "goal",
+     "player": 8470384,
+     "dec": null,
+     "prob": 0.3814666666666667,
+     "title": "Jesper Pettersson anytime goal"
+    }
+   ],
+   "joint": 0.25,
+   "independent": 0.1967605066666667,
+   "lift": 1.2705801801147356,
+   "fairDecimal": 4,
+   "bookDecimal": null,
+   "ev": null,
+   "fairOdds": "+300"
+  },
+  {
+   "game": "2026021442",
+   "matchup": "NOR @ FOX",
+   "legs": [
+    {
+     "game": "2026021442",
+     "market": "ml",
+     "side": "away",
+     "dec": null,
+     "prob": 0.6288,
+     "title": "NOR moneyline"
+    },
+    {
+     "game": "2026021442",
+     "market": "goal",
+     "player": 8470312,
+     "dec": null,
+     "prob": 0.4494,
+     "title": "Mikko Makar anytime goal"
+    }
+   ],
+   "joint": 0.3337333333333333,
+   "independent": 0.28258272,
+   "lift": 1.1810111153765288,
+   "fairDecimal": 2.9964043148222133,
+   "bookDecimal": null,
+   "ev": null,
+   "fairOdds": "+200"
+  },
+  {
+   "game": "2026021440",
+   "matchup": "ELM @ EAS",
+   "legs": [
+    {
+     "game": "2026021440",
+     "market": "ml",
+     "side": "home",
+     "dec": null,
+     "prob": 0.5358,
+     "title": "EAS moneyline"
+    },
+    {
+     "game": "2026021440",
+     "market": "saves",
+     "team": "home",
+     "side": "over",
+     "line": 27.5,
+     "dec": null,
+     "prob": 0.531,
+     "title": "Teuvo Eklund over 27.5 saves"
+    }
+   ],
+   "joint": 0.3164,
+   "independent": 0.28450980000000003,
+   "lift": 1.1120882303526978,
+   "fairDecimal": 3.1605562579013906,
+   "bookDecimal": null,
+   "ev": null,
+   "fairOdds": "+216"
+  },
+  {
+   "game": "2026021441",
+   "matchup": "PIN @ MAP",
+   "legs": [
+    {
+     "game": "2026021441",
+     "market": "ml",
+     "side": "away",
+     "dec": null,
+     "prob": 0.6136,
+     "title": "PIN moneyline"
+    },
+    {
+     "game": "2026021441",
+     "market": "saves",
+     "team": "home",
+     "side": "under",
+     "line": 30.5,
+     "dec": null,
+     "prob": 0.4844,
+     "title": "Liam Makar under 30.5 saves"
+    }
+   ],
+   "joint": 0.32886666666666664,
+   "independent": 0.29722784,
+   "lift": 1.1064463768490416,
+   "fairDecimal": 3.040745996351105,
+   "bookDecimal": null,
+   "ev": null,
+   "fairOdds": "+204"
+  },
+  {
+   "game": "2026021439",
+   "matchup": "YAR @ ZEN",
+   "legs": [
+    {
+     "game": "2026021439",
+     "market": "ml",
+     "side": "away",
+     "dec": null,
+     "prob": 0.5201333333333333,
+     "title": "YAR moneyline"
+    },
+    {
+     "game": "2026021439",
+     "market": "saves",
+     "team": "away",
+     "side": "over",
+     "line": 26.5,
+     "dec": null,
+     "prob": 0.5403333333333333,
+     "title": "Zach Wennberg over 26.5 saves"
+    }
+   ],
+   "joint": 0.3085333333333333,
+   "independent": 0.28104537777777777,
+   "lift": 1.0978061115002227,
+   "fairDecimal": 3.24114088159032,
+   "bookDecimal": null,
+   "ev": null,
+   "fairOdds": "+224"
+  },
+  {
+   "game": "2026021438",
+   "matchup": "WES @ RID",
+   "legs": [
+    {
+     "game": "2026021438",
+     "market": "ml",
+     "side": "home",
+     "dec": null,
+     "prob": 0.6136666666666667,
+     "title": "RID moneyline"
+    },
+    {
+     "game": "2026021438",
+     "market": "saves",
+     "team": "home",
+     "side": "over",
+     "line": 27.5,
+     "dec": null,
+     "prob": 0.5307333333333333,
+     "title": "Filip Rantanen over 27.5 saves"
+    }
+   ],
+   "joint": 0.3546666666666667,
+   "independent": 0.32569335555555556,
+   "lift": 1.0889588645788906,
+   "fairDecimal": 2.819548872180451,
+   "bookDecimal": null,
+   "ev": null,
+   "fairOdds": "+182"
+  }
+ ],
+ "priced": 0,
+ "generatedAt": "2026-12-20T03:35:43.795Z",
+ "sims": 15000,
+ "book": {
+  "matched": 0,
+  "skipped": [],
+  "rows": []
+ }
+}

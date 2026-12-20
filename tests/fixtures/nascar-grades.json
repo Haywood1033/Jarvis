@@ -1,0 +1,9 @@
+{
+ "races": [],
+ "totals": null,
+ "storage": {
+  "connected": false,
+  "note": "No database connected, so pre-race projections aren't being saved. Set DATABASE_URL (or POSTGRES_URL) to a Postgres connection string."
+ },
+ "note": "No database connected, so pre-race projections aren't being saved. Set DATABASE_URL (or POSTGRES_URL) to a Postgres connection string."
+}

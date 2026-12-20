@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarvis · Daily brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0e1a; --surface: #10162a; --surface-2: #151d34; --surface-3: #1c2541;
+  --line: #232d47; --line-2: #33405f;
+  --ink: #e9edf5; --ink-2: #b0b9cc; --ink-3: #8690a8;
+  --accent: #2dd4bf; --accent-wash: rgba(45, 212, 191, 0.12);
+  --pos: #4ade80; --pos-wash: rgba(74, 222, 128, 0.12);
+  --neg: #f87171; --neg-wash: rgba(248, 113, 113, 0.12);
+  --warn: #fbbf24; --warn-wash: rgba(251, 191, 36, 0.12);
+  --info: #60a5fa; --info-wash: rgba(96, 165, 250, 0.12);
+  --r: 10px; --r-sm: 6px;
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+main { max-width: 1080px; margin: 0 auto; padding: 20px 16px 64px; }
+header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.brand { font-weight: 700; font-size: 22px; letter-spacing: -0.02em; }
+.brand span { color: var(--accent); }
+.date { color: var(--ink-3); }
+.spacer { flex: 1; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 600; background: var(--surface-3); color: var(--ink-2); white-space: nowrap; }
+.pill.pos { background: var(--pos-wash); color: var(--pos); } .pill.warn { background: var(--warn-wash); color: var(--warn); }
+.pill.neg { background: var(--neg-wash); color: var(--neg); } .pill.info { background: var(--info-wash); color: var(--info); }
+.pill.accent { background: var(--accent-wash); color: var(--accent); }
+button, .btn { font: 600 13.5px var(--font); color: var(--ink); background: var(--surface-3); border: 1px solid var(--line-2); border-radius: var(--r-sm); padding: 7px 12px; cursor: pointer; }
+button.primary { background: var(--accent); color: #062a26; border-color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+input { font: 14px var(--font); background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-2); border-radius: var(--r-sm); padding: 6px 8px; width: 96px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; margin-bottom: 16px; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); margin: 0 0 12px; font-weight: 600; }
+.headline { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; line-height: 1.3; }
+.summary { color: var(--ink-2); font-size: 15.5px; margin: 0; }
+.bottom { margin-top: 14px; padding: 10px 12px; border-left: 3px solid var(--accent); background: var(--accent-wash); border-radius: 0 var(--r-sm) var(--r-sm) 0; font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 16px; }
+.kpi { background: var(--surface-2); border-radius: var(--r-sm); padding: 10px 12px; }
+.kpi .v { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.kpi .l { font-size: 12.5px; color: var(--ink-3); }
+.play { border-top: 1px solid var(--line); padding: 14px 0; display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; }
+.play:first-of-type { border-top: 0; padding-top: 0; }
+.play .t { font-weight: 600; font-size: 15.5px; }
+.play .s { color: var(--ink-3); font-size: 13px; }
+.play .stake { text-align: right; }
+.play .stake .v { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.play .why { grid-column: 1 / -1; color: var(--ink-2); font-size: 14px; }
+.play.vetoed .t { text-decoration: line-through; color: var(--ink-3); }
+.nums { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.nums span { font-size: 12.5px; background: var(--surface-2); border-radius: 4px; padding: 2px 7px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.nums b { color: var(--ink); font-weight: 600; }
+.empty { color: var(--ink-3); font-style: italic; }
+ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+ol.steps li { counter-increment: s; position: relative; padding: 0 0 14px 34px; }
+ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; background: var(--surface-3); color: var(--accent); font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+ol.steps .st { font-weight: 600; }
+ol.steps .sd { color: var(--ink-2); font-size: 14px; }
+.sub { color: var(--ink-3); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; margin: 14px 0 8px; font-weight: 600; }
+details summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 14px; }
+.raw { white-space: pre-wrap; color: var(--ink-2); font-size: 13.5px; margin-top: 10px; max-height: 480px; overflow: auto; background: var(--surface-2); padding: 12px; border-radius: var(--r-sm); }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+.app { background: var(--surface-2); border-radius: var(--r-sm); padding: 10px 12px; }
+.app .n { font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
+.app .d { color: var(--ink-3); font-size: 13px; margin-top: 4px; }
+.bar { height: 5px; background: var(--surface-3); border-radius: 3px; margin-top: 8px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+ul.risks { margin: 0; padding-left: 18px; color: var(--ink-2); }
+.foot { color: var(--ink-3); font-size: 12.5px; margin-top: 24px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.loading { color: var(--ink-3); padding: 40px 0; text-align: center; }
+@media (max-width: 600px) { .headline { font-size: 19px; } .play { grid-template-columns: 1fr; } .play .stake { text-align: left; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">J<span>A</span>RVIS</div>
+    <div class="date" id="date"></div>
+    <span id="lock"></span>
+    <div class="spacer"></div>
+    <label class="row" style="font-size:13px;color:var(--ink-3)">Bankroll $<input id="bankroll" type="number" min="1" step="50"></label>
+    <button id="board">Live numbers</button>
+    <button id="run" class="primary">Run now</button>
+  </header>
+  <div id="out"><div class="loading">Loading today's brief…</div></div>
+  <p class="foot">Probabilities, not promises. Expected value is an average over many bets; losing days and losing weeks are normal. Stakes are a share of the bankroll you set, sized at a quarter of the Kelly amount with hard caps. Bet only what you can afford to lose, and only where it's legal for you. Help: 1-800-GAMBLER.</p>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const pct = (p, d = 0) => p == null ? '—' : `${(p * 100).toFixed(d)}%`;
+const sgnPct = (p, d = 1) => p == null ? '—' : `${p >= 0 ? '+' : '−'}${Math.abs(p * 100).toFixed(d)}%`;
+const money = n => `$${(Math.round(n * 100) / 100).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const bankroll = () => Number(localStorage.getItem('jarvis.bankroll')) || null;
+let current = null;
+
+function lockPill(l) {
+  if (!l) return '';
+  const m = { locked: ['pos', 'Locked'], unconfirmed: ['warn', 'Unconfirmed'], draft: ['warn', 'Draft'], none: ['', 'Not run yet'], live: ['info', 'Live numbers, no analyst'] }[l.state] || ['', l.state];
+  return `<span class="pill ${m[0]}" title="${esc(l.note || (l.savedAt ? 'Saved ' + new Date(l.savedAt).toLocaleString() : ''))}">${m[1]}</span>`;
+}
+
+function nums(x) {
+  const m = x.market;
+  return `<div class="nums">
+    <span>Model <b>${pct(x.modelProb, 1)}</b></span>
+    ${m ? `<span>Market <b>${pct(m.prob, 1)}</b> · ${esc(m.source)}</span>` : '<span>No market reference</span>'}
+    ${m ? `<span>Believed <b>${pct(x.adjProb, 1)}</b> (${Math.round((x.trust || 0) * 100)}% trust in the app)</span>` : ''}
+    ${x.ev != null ? `<span>EV <b>${sgnPct(x.ev)}</b></span>` : ''}
+    ${m && m.price ? `<span>Price <b>${esc(m.price.american)}</b>${m.price.assumed ? ' (assumed)' : ''}</span>` : ''}
+    ${x.tier ? `<span>${esc(x.tier)}</span>` : ''}
+  </div>`;
+}
+
+function betRow(x, br) {
+  const v = x.verdict || {}, conv = { high: 'pos', medium: 'accent', low: '' }[v.conviction] || '';
+  const amt = br ? money(x.stake * br) : `${(x.stake * 100).toFixed(2)}%`;
+  return `<div class="play ${x.vetoed ? 'vetoed' : ''}">
+    <div><div class="t">${esc(x.title)}</div><div class="s">${esc(x.sport)} · ${esc(x.sub || x.event || '')}</div>${nums(x)}</div>
+    <div class="stake">${x.vetoed ? '<span class="pill neg">Vetoed</span>' : `<div class="v">${amt}</div><div class="s">${(x.stake * 100).toFixed(2)}% of bankroll</div>`}
+      ${v.conviction && !x.vetoed ? `<div style="margin-top:4px"><span class="pill ${conv}">${esc(v.conviction)} conviction</span></div>` : ''}</div>
+    ${v.rationale ? `<div class="why">${esc(v.rationale)}</div>` : ''}
+  </div>`;
+}
+
+function checkRow(x) {
+  const v = x.verdict;
+  return `<div class="play ${v && v.decision === 'veto' ? 'vetoed' : ''}">
+    <div><div class="t">${esc(x.title)}</div><div class="s">${esc(x.sport)} · ${esc(x.sub || x.event || '')}</div>${nums(x)}</div>
+    <div class="stake"><div class="s">Bet only at</div><div class="v">${esc(x.minPrice?.american || '—')}</div><div class="s">or better</div></div>
+    ${v && v.rationale ? `<div class="why">${v.decision === 'veto' ? '<b>Pass:</b> ' : ''}${esc(v.rationale)}</div>` : ''}
+  </div>`;
+}
+
+function leanRow(x) {
+  return `<div class="play">
+    <div><div class="t">${esc(x.title)}</div><div class="s">${esc(x.sport)} · ${esc(x.sub || x.event || '')}</div>${nums(x)}</div>
+    <div class="stake"><div class="s">Worth it at</div><div class="v">${esc(x.minPrice?.american || '—')}</div><div class="s">or better</div></div>
+    ${x.note ? `<div class="why">${esc(x.note)}</div>` : (x.reasons && x.reasons.length ? `<div class="why">${esc(x.reasons[0])}</div>` : '')}
+  </div>`;
+}
+
+function render(b) {
+  current = b;
+  $('#date').textContent = b.date ? new Date(b.date + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' }) : '';
+  $('#lock').innerHTML = lockPill(b.lock);
+  if (b.empty || !b.board) {
+    $('#out').innerHTML = `<div class="card"><p class="headline">No brief yet for this day.</p><p class="summary">${esc(b.note || 'The analyst runs every morning. Press Run now (needs your Jarvis key) or Live numbers to see the board without the analyst.')}</p></div>`;
+    return;
+  }
+  const br = bankroll() || b.bankroll, a = b.analysis, bd = b.board, t = bd.totals;
+  const bets = bd.bets || [], kept = bets.filter(x => !x.vetoed);
+  const html = [];
+  // Executive summary
+  html.push(`<section class="card"><h2>Executive summary</h2>
+    ${a ? `<p class="headline">${esc(a.headline)}</p><p class="summary">${esc(a.executive_summary)}</p>` : `<p class="headline">${kept.length ? `${kept.length} bet${kept.length > 1 ? 's' : ''} clear the bar on the numbers.` : 'Nothing clears the bar today.'}</p><p class="summary">${esc(b.analyst && b.analyst.error ? 'The analyst did not run: ' + b.analyst.error : 'Numbers only: the analyst has not reviewed this board.')}</p>`}
+    <div class="kpis">
+      <div class="kpi"><div class="v">${kept.length}</div><div class="l">Bets${t.vetoed ? ` (${t.vetoed} vetoed)` : ''}</div></div>
+      <div class="kpi"><div class="v">${money((t.exposure || 0) * br)}</div><div class="l">Total risk · ${pct(t.exposure, 1)} of ${money(br)}</div></div>
+      <div class="kpi"><div class="v">${money((t.expectedProfit || 0) * br)}</div><div class="l">Expected profit (average, not promised)</div></div>
+      <div class="kpi"><div class="v">${(b.apps || []).filter(x => x.status === 'ok').length}/${(b.apps || []).length}</div><div class="l">Apps with a slate today</div></div>
+    </div>
+    ${a ? `<div class="bottom">${esc(a.bottom_line)}</div>` : ''}
+  </section>`);
+  // The card
+  html.push(`<section class="card"><h2>Today's card</h2>${bets.length ? bets.map(x => betRow(x, br)).join('') : '<p class="empty">No bet clears 3% expected value after discounting each app by its track record. A quiet day is a correct answer.</p>'}</section>`);
+  if ((bd.priceChecks || []).length) html.push(`<section class="card"><h2>Check these prices</h2><p class="s" style="color:var(--ink-3);margin:-4px 0 12px;font-size:13.5px">The model beats the market's line here, but there's no price in the feed. Bet only at the listed price or better.</p>${bd.priceChecks.map(checkRow).join('')}</section>`);
+  const watch = (bd.watchlist && bd.watchlist.length ? bd.watchlist : (bd.leans || []).slice(0, 5));
+  if (watch.length) html.push(`<section class="card"><h2>Watchlist · model-only leans</h2><p class="s" style="color:var(--ink-3);margin:-4px 0 12px;font-size:13.5px">No market to check these against, so they're not staked. Worth a bet only at a price 10% better than the model's fair odds.</p>${watch.map(leanRow).join('')}</section>`);
+  // Thought process
+  const steps = [...(b.pipeline || []), ...((a && a.thought_process) || [])];
+  html.push(`<section class="card"><h2>Thought process</h2><ol class="steps">${steps.map(s => `<li><div class="st">${esc(s.title)}</div><div class="sd">${esc(s.detail)}</div></li>`).join('')}</ol>
+    ${a && a.risk_notes && a.risk_notes.length ? `<div class="sub">Risk notes</div><ul class="risks">${a.risk_notes.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+    ${b.reasoning ? `<details style="margin-top:14px"><summary>Full reasoning trace</summary><div class="raw">${esc(b.reasoning)}</div></details>` : ''}
+  </section>`);
+  // Apps
+  const trust = Object.fromEntries((bd.trust || []).map(x => [x.app, x]));
+  html.push(`<section class="card"><h2>Apps scanned</h2><div class="apps">${(b.apps || []).map(s => {
+    const tr = trust[s.app], st = { ok: ['pos', 'Slate'], empty: ['', 'Nothing today'], error: ['neg', 'Unreachable'] }[s.status] || ['', s.status];
+    return `<div class="app"><div class="n"><span>${esc(s.sport)}</span><span class="pill ${st[0]}">${st[1]}</span></div>
+      <div class="d">${s.status === 'ok' ? `${s.plays} plays · ${esc(s.event || '')}` : esc(s.error || s.note || '')}</div>
+      <div class="d">Record: ${esc(s.record?.note || '—')}</div>
+      ${tr ? `<div class="bar" title="How far the app is believed over the market"><i style="width:${Math.round(tr.weight * 100)}%"></i></div><div class="d">Believed ${Math.round(tr.weight * 100)}% over the market</div>` : ''}
+    </div>`;
+  }).join('')}</div></section>`);
+  $('#out').innerHTML = html.join('');
+}
+
+async function load(url, opts) {
+  const r = await fetch(url, opts);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
+  return j;
+}
+
+async function init() {
+  const br = bankroll(); if (br) $('#bankroll').value = br;
+  const date = new URLSearchParams(location.search).get('date');
+  try { render(await load('/api/brief' + (date ? `?date=${date}` : ''))); }
+  catch (e) { $('#out').innerHTML = `<div class="card"><p class="headline">Couldn't load the brief.</p><p class="summary">${esc(e.message)}</p></div>`; }
+}
+
+$('#bankroll').addEventListener('change', e => { const v = Number(e.target.value); if (v > 0) localStorage.setItem('jarvis.bankroll', v); else localStorage.removeItem('jarvis.bankroll'); if (current) render(current); });
+
+$('#run').addEventListener('click', async () => {
+  let key = localStorage.getItem('jarvis.key');
+  if (!key) { key = prompt('Jarvis key (JARVIS_KEY in Vercel):'); if (!key) return; localStorage.setItem('jarvis.key', key); }
+  const btn = $('#run'); btn.disabled = true; btn.textContent = 'Scanning and thinking… (1–4 min)';
+  try { render(await load('/api/brief?run=1', { headers: { 'x-jarvis-key': key } })); }
+  catch (e) { if (/key/i.test(e.message)) localStorage.removeItem('jarvis.key'); alert(e.message); }
+  finally { btn.disabled = false; btn.textContent = 'Run now'; }
+});
+
+$('#board').addEventListener('click', async () => {
+  const btn = $('#board'); btn.disabled = true; btn.textContent = 'Scanning…';
+  try { const s = await load('/api/scan'); render({ date: new Date().toISOString().slice(0, 10), bankroll: s.board.totals.bankroll, apps: s.apps, board: s.board, analysis: null, analyst: { ok: false }, pipeline: [], lock: { state: 'live' } }); }
+  catch (e) { alert(e.message); }
+  finally { btn.disabled = false; btn.textContent = 'Live numbers'; }
+});
+
+init();
+</script>
+</body>
+</html>

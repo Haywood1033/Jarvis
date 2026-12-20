@@ -1,0 +1,9 @@
+{
+ "games": [],
+ "totals": null,
+ "storage": {
+  "connected": false,
+  "note": "No database connected, so pre-game projections aren't being saved. This deployment sees no database-like variables at all. Set one of DATABASE_URL, DATABASE_URL_POOLED, POSTGRES_URL, PRISMA_DATABASE_URL for the Production environment in Vercel, then redeploy (new variables only reach new deployments)."
+ },
+ "note": "No database connected, so pre-game projections aren't being saved. This deployment sees no database-like variables at all. Set one of DATABASE_URL, DATABASE_URL_POOLED, POSTGRES_URL, PRISMA_DATABASE_URL for the Production environment in Vercel, then redeploy (new variables only reach new deployments)."
+}

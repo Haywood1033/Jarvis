@@ -1,0 +1,1606 @@
+{
+ "event": {
+  "id": "401777",
+  "name": "Sample Open (synthetic data)",
+  "state": "pre"
+ },
+ "minEv": 0.03,
+ "matchups": [
+  {
+   "round": 1,
+   "inferred": false,
+   "mode": "model",
+   "summary": "The biggest mismatches on the R1 sheet. These favorites out-rate their groupmates by +1.23 strokes/round on average, vs +0.59 for a typical group favorite, and win their group 46% of the time vs 33% for an even split. 5 of 6 also carry a form or course-history boost. Upload book prices on Matchups to rank by value instead.",
+   "plays": [
+    {
+     "id": "1052",
+     "name": "Max Carver",
+     "round": 1,
+     "prob": 0.502588888888888,
+     "fairOdds": "−101",
+     "group": {
+      "local": "12:29 PM",
+      "startHole": 1,
+      "size": 3,
+      "wave": "PM",
+      "opponents": [
+       "Luke Carver",
+       "Nate Carver"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.5813310389716944,
+     "reasons": [
+      "Out-rates groupmates by +1.58 strokes/round (+1.48 vs Luke Carver +0.07, Nate Carver −0.28)",
+      "Beats Luke Carver, the toughest groupmate, in 65% of simulated rounds head to head",
+      "Course history adds +0.35 strokes/round (22 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "round": 1,
+     "prob": 0.47491111111111023,
+     "fairOdds": "+111",
+     "group": {
+      "local": "11:45 AM",
+      "startHole": 1,
+      "size": 3,
+      "wave": "PM",
+      "opponents": [
+       "Eli Archer",
+       "Finn Archer"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.3079641505600201,
+     "reasons": [
+      "Out-rates groupmates by +1.31 strokes/round (+2.56 vs Eli Archer +1.54, Finn Archer +0.96)",
+      "Beats Eli Archer, the toughest groupmate, in 61% of simulated rounds head to head",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1103",
+     "name": "Dane Foster",
+     "round": 1,
+     "prob": 0.46432222222222147,
+     "fairOdds": "+115",
+     "group": {
+      "local": "8:13 AM",
+      "startHole": 10,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Cole Foster",
+       "Eli Foster"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.2658505221592005,
+     "reasons": [
+      "Out-rates groupmates by +1.27 strokes/round (−0.44 vs Cole Foster −1.75, Eli Foster −1.67)",
+      "Beats Eli Foster, the toughest groupmate, in 63% of simulated rounds head to head",
+      "Course history adds +0.19 strokes/round (14 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1086",
+     "name": "Gabe Ellis",
+     "round": 1,
+     "prob": 0.45599999999999913,
+     "fairOdds": "+119",
+     "group": {
+      "local": "8:02 AM",
+      "startHole": 1,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Eli Ellis",
+       "Finn Ellis"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.1849957966759694,
+     "reasons": [
+      "Out-rates groupmates by +1.18 strokes/round (+0.23 vs Eli Ellis −1.14, Finn Ellis −0.78)",
+      "Beats Finn Ellis, the toughest groupmate, in 62% of simulated rounds head to head",
+      "Course history adds +0.27 strokes/round (14 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1090",
+     "name": "Kurt Ellis",
+     "round": 1,
+     "prob": 0.44991111111111026,
+     "fairOdds": "+122",
+     "group": {
+      "local": "8:02 AM",
+      "startHole": 10,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Luke Ellis",
+       "Max Ellis"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.1401598316867394,
+     "reasons": [
+      "Out-rates groupmates by +1.14 strokes/round (−0.30 vs Luke Ellis −1.81, Max Ellis −1.07)",
+      "Beats Max Ellis, the toughest groupmate, in 59% of simulated rounds head to head",
+      "Course history adds +0.24 strokes/round (22 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1060",
+     "name": "Alex Dalton",
+     "round": 1,
+     "prob": 0.4354111111111104,
+     "fairOdds": "+130",
+     "group": {
+      "local": "7:40 AM",
+      "startHole": 1,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Ben Dalton",
+       "Cole Dalton"
+      ]
+     },
+     "book": null,
+     "sgGap": 0.9081543269869041,
+     "reasons": [
+      "Out-rates groupmates by +0.91 strokes/round (+0.37 vs Ben Dalton −0.32, Cole Dalton −0.75)",
+      "Beats Ben Dalton, the toughest groupmate, in 59% of simulated rounds head to head",
+      "In form: +0.7 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.27 strokes/round (22 rounds here, regressed)"
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "inferred": true,
+   "mode": "model",
+   "summary": "The biggest mismatches on the R2 sheet. These favorites out-rate their groupmates by +1.26 strokes/round on average, vs +0.59 for a typical group favorite, and win their group 47% of the time vs 33% for an even split. 5 of 6 also carry a form or course-history boost. Upload book prices on Matchups to rank by value instead.",
+   "plays": [
+    {
+     "id": "1052",
+     "name": "Max Carver",
+     "round": 2,
+     "prob": 0.5081444444444433,
+     "fairOdds": "−103",
+     "group": {
+      "local": "7:29 AM",
+      "startHole": 10,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Luke Carver",
+       "Nate Carver"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.5813310389716944,
+     "reasons": [
+      "Out-rates groupmates by +1.58 strokes/round (+1.48 vs Luke Carver +0.07, Nate Carver −0.28)",
+      "Beats Luke Carver, the toughest groupmate, in 65% of simulated rounds head to head",
+      "Course history adds +0.35 strokes/round (22 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "round": 2,
+     "prob": 0.48104444444444333,
+     "fairOdds": "+108",
+     "group": {
+      "local": "6:45 AM",
+      "startHole": 10,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Eli Archer",
+       "Finn Archer"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.3079641505600201,
+     "reasons": [
+      "Out-rates groupmates by +1.31 strokes/round (+2.56 vs Eli Archer +1.54, Finn Archer +0.96)",
+      "Beats Eli Archer, the toughest groupmate, in 61% of simulated rounds head to head",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1103",
+     "name": "Dane Foster",
+     "round": 2,
+     "prob": 0.46311111111110986,
+     "fairOdds": "+116",
+     "group": {
+      "local": "1:13 PM",
+      "startHole": 1,
+      "size": 3,
+      "wave": "PM",
+      "opponents": [
+       "Cole Foster",
+       "Eli Foster"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.2658505221592005,
+     "reasons": [
+      "Out-rates groupmates by +1.27 strokes/round (−0.44 vs Cole Foster −1.75, Eli Foster −1.67)",
+      "Beats Eli Foster, the toughest groupmate, in 63% of simulated rounds head to head",
+      "Course history adds +0.19 strokes/round (14 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1086",
+     "name": "Gabe Ellis",
+     "round": 2,
+     "prob": 0.46165555555555454,
+     "fairOdds": "+117",
+     "group": {
+      "local": "1:02 PM",
+      "startHole": 10,
+      "size": 3,
+      "wave": "PM",
+      "opponents": [
+       "Eli Ellis",
+       "Finn Ellis"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.1849957966759694,
+     "reasons": [
+      "Out-rates groupmates by +1.18 strokes/round (+0.23 vs Eli Ellis −1.14, Finn Ellis −0.78)",
+      "Beats Finn Ellis, the toughest groupmate, in 62% of simulated rounds head to head",
+      "Course history adds +0.27 strokes/round (14 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1090",
+     "name": "Kurt Ellis",
+     "round": 2,
+     "prob": 0.4504444444444436,
+     "fairOdds": "+122",
+     "group": {
+      "local": "1:02 PM",
+      "startHole": 1,
+      "size": 3,
+      "wave": "PM",
+      "opponents": [
+       "Luke Ellis",
+       "Max Ellis"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.1401598316867394,
+     "reasons": [
+      "Out-rates groupmates by +1.14 strokes/round (−0.30 vs Luke Ellis −1.81, Max Ellis −1.07)",
+      "Beats Max Ellis, the toughest groupmate, in 59% of simulated rounds head to head",
+      "Course history adds +0.24 strokes/round (22 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1017",
+     "name": "Reid Archer",
+     "round": 2,
+     "prob": 0.43895555555555443,
+     "fairOdds": "+128",
+     "group": {
+      "local": "6:56 AM",
+      "startHole": 10,
+      "size": 3,
+      "wave": "AM",
+      "opponents": [
+       "Paul Archer",
+       "Quin Archer"
+      ]
+     },
+     "book": null,
+     "sgGap": 1.0759308580153961,
+     "reasons": [
+      "Out-rates groupmates by +1.08 strokes/round (+1.64 vs Paul Archer +0.99, Quin Archer +0.14)",
+      "Beats Paul Archer, the toughest groupmate, in 58% of simulated rounds head to head",
+      "Course history adds +0.25 strokes/round (20 rounds here, regressed)"
+     ]
+    }
+   ]
+  }
+ ],
+ "finishing": {
+  "win": {
+   "label": "Win",
+   "mode": "model",
+   "summary": "The model's strongest win candidates: 6.6% on average vs 0.5% for the rest of the field. They project +2.18 strokes/round vs −0.12. 1 rates meaningfully higher this week than long-run skill alone (course fit, form or draw); 5 have the better side of the draw: the parts of a projection a skill-based price is most likely to miss. Upload prices to see which of these are actually value.",
+   "plays": [
+    {
+     "id": "1002",
+     "name": "Cole Archer",
+     "prob": 0.10073333333333333,
+     "fairOdds": "+893",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.48 strokes/round vs an average tour player, 2nd in the field",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "prob": 0.0934,
+     "fairOdds": "+971",
+     "draw": "PM/AM",
+     "book": null,
+     "reasons": [
+      "Projected +2.56 strokes/round vs an average tour player, 1st in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1006",
+     "name": "Gabe Archer",
+     "prob": 0.06773333333333334,
+     "fairOdds": "+1376",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.28 strokes/round vs an average tour player, 3rd in the field",
+      "In form: +0.6 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.31 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1018",
+     "name": "Sam Archer",
+     "prob": 0.048133333333333334,
+     "fairOdds": "+1978",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.79 strokes/round vs an average tour player, 7th in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1001",
+     "name": "Ben Archer",
+     "prob": 0.048,
+     "fairOdds": "+1983",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.03 strokes/round vs an average tour player, 4th in the field",
+      "Course history adds +0.23 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1014",
+     "name": "Owen Archer",
+     "prob": 0.0394,
+     "fairOdds": "+2438",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.96 strokes/round vs an average tour player, 5th in the field",
+      "Rates 10th on long-run skill but 4th once this week's course fit, form and draw are added",
+      "Course history adds +0.40 strokes/round (16 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    }
+   ]
+  },
+  "top5": {
+   "label": "Top 5",
+   "mode": "model",
+   "summary": "The model's strongest top 5 candidates: 24.4% on average vs 2.8% for the rest of the field. They project +2.18 strokes/round vs −0.12. 1 rates meaningfully higher this week than long-run skill alone (course fit, form or draw); 5 have the better side of the draw: the parts of a projection a skill-based price is most likely to miss. Upload prices to see which of these are actually value.",
+   "plays": [
+    {
+     "id": "1002",
+     "name": "Cole Archer",
+     "prob": 0.32310431216931196,
+     "fairOdds": "+209",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.48 strokes/round vs an average tour player, 2nd in the field",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "prob": 0.2972234126984126,
+     "fairOdds": "+236",
+     "draw": "PM/AM",
+     "book": null,
+     "reasons": [
+      "Projected +2.56 strokes/round vs an average tour player, 1st in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1006",
+     "name": "Gabe Archer",
+     "prob": 0.26654098124098125,
+     "fairOdds": "+275",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.28 strokes/round vs an average tour player, 3rd in the field",
+      "In form: +0.6 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.31 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1001",
+     "name": "Ben Archer",
+     "prob": 0.20994015873015884,
+     "fairOdds": "+376",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.03 strokes/round vs an average tour player, 4th in the field",
+      "Course history adds +0.23 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1018",
+     "name": "Sam Archer",
+     "prob": 0.18754023809523818,
+     "fairOdds": "+433",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.79 strokes/round vs an average tour player, 7th in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1014",
+     "name": "Owen Archer",
+     "prob": 0.18187629629629642,
+     "fairOdds": "+450",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.96 strokes/round vs an average tour player, 5th in the field",
+      "Rates 10th on long-run skill but 4th once this week's course fit, form and draw are added",
+      "Course history adds +0.40 strokes/round (16 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    }
+   ]
+  },
+  "top10": {
+   "label": "Top 10",
+   "mode": "model",
+   "summary": "The model's strongest top 10 candidates: 39.8% on average vs 6.0% for the rest of the field. They project +2.18 strokes/round vs −0.12. 1 rates meaningfully higher this week than long-run skill alone (course fit, form or draw); 5 have the better side of the draw: the parts of a projection a skill-based price is most likely to miss. Upload prices to see which of these are actually value.",
+   "plays": [
+    {
+     "id": "1002",
+     "name": "Cole Archer",
+     "prob": 0.48958183742183753,
+     "fairOdds": "+104",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.48 strokes/round vs an average tour player, 2nd in the field",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "prob": 0.44763640692640655,
+     "fairOdds": "+123",
+     "draw": "PM/AM",
+     "book": null,
+     "reasons": [
+      "Projected +2.56 strokes/round vs an average tour player, 1st in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1006",
+     "name": "Gabe Archer",
+     "prob": 0.434685521885522,
+     "fairOdds": "+130",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.28 strokes/round vs an average tour player, 3rd in the field",
+      "In form: +0.6 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.31 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1001",
+     "name": "Ben Archer",
+     "prob": 0.3639227368927368,
+     "fairOdds": "+175",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.03 strokes/round vs an average tour player, 4th in the field",
+      "Course history adds +0.23 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1014",
+     "name": "Owen Archer",
+     "prob": 0.33476568783068833,
+     "fairOdds": "+199",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.96 strokes/round vs an average tour player, 5th in the field",
+      "Rates 10th on long-run skill but 4th once this week's course fit, form and draw are added",
+      "Course history adds +0.40 strokes/round (16 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1018",
+     "name": "Sam Archer",
+     "prob": 0.31912044973544956,
+     "fairOdds": "+213",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.79 strokes/round vs an average tour player, 7th in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    }
+   ]
+  },
+  "top20": {
+   "label": "Top 20",
+   "mode": "model",
+   "summary": "The model's strongest top 20 candidates: 60.1% on average vs 13.0% for the rest of the field. They project +2.18 strokes/round vs −0.12. 1 rates meaningfully higher this week than long-run skill alone (course fit, form or draw); 5 have the better side of the draw: the parts of a projection a skill-based price is most likely to miss. Upload prices to see which of these are actually value.",
+   "plays": [
+    {
+     "id": "1002",
+     "name": "Cole Archer",
+     "prob": 0.6871856754356761,
+     "fairOdds": "−220",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.48 strokes/round vs an average tour player, 2nd in the field",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1006",
+     "name": "Gabe Archer",
+     "prob": 0.6457970170570175,
+     "fairOdds": "−182",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.28 strokes/round vs an average tour player, 3rd in the field",
+      "In form: +0.6 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.31 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2",
+      "Steady scorer (2.61-stroke round spread): fewer blow-up rounds"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "prob": 0.6334605622155617,
+     "fairOdds": "−173",
+     "draw": "PM/AM",
+     "book": null,
+     "reasons": [
+      "Projected +2.56 strokes/round vs an average tour player, 1st in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1001",
+     "name": "Ben Archer",
+     "prob": 0.5748751367151367,
+     "fairOdds": "−135",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.03 strokes/round vs an average tour player, 4th in the field",
+      "Course history adds +0.23 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1014",
+     "name": "Owen Archer",
+     "prob": 0.5596519019869023,
+     "fairOdds": "−127",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.96 strokes/round vs an average tour player, 5th in the field",
+      "Rates 10th on long-run skill but 4th once this week's course fit, form and draw are added",
+      "Course history adds +0.40 strokes/round (16 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2",
+      "Steady scorer (2.51-stroke round spread): fewer blow-up rounds"
+     ]
+    },
+    {
+     "id": "1018",
+     "name": "Sam Archer",
+     "prob": 0.5039553552003558,
+     "fairOdds": "−102",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.79 strokes/round vs an average tour player, 7th in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    }
+   ]
+  },
+  "makeCut": {
+   "label": "Make cut",
+   "mode": "model",
+   "summary": "The model's strongest make cut candidates: 91% on average vs 51.5% for the rest of the field. They project +2.18 strokes/round vs −0.12. 1 rates meaningfully higher this week than long-run skill alone (course fit, form or draw); 5 have the better side of the draw: the parts of a projection a skill-based price is most likely to miss. Upload prices to see which of these are actually value.",
+   "plays": [
+    {
+     "id": "1002",
+     "name": "Cole Archer",
+     "prob": 0.937,
+     "fairOdds": "−1487",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.48 strokes/round vs an average tour player, 2nd in the field",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1006",
+     "name": "Gabe Archer",
+     "prob": 0.9316,
+     "fairOdds": "−1362",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.28 strokes/round vs an average tour player, 3rd in the field",
+      "In form: +0.6 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.31 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2",
+      "Steady scorer (2.61-stroke round spread): fewer blow-up rounds"
+     ]
+    },
+    {
+     "id": "1001",
+     "name": "Ben Archer",
+     "prob": 0.916,
+     "fairOdds": "−1090",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +2.03 strokes/round vs an average tour player, 4th in the field",
+      "Course history adds +0.23 strokes/round (20 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    },
+    {
+     "id": "1014",
+     "name": "Owen Archer",
+     "prob": 0.9132666666666667,
+     "fairOdds": "−1053",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.96 strokes/round vs an average tour player, 5th in the field",
+      "Rates 10th on long-run skill but 4th once this week's course fit, form and draw are added",
+      "Course history adds +0.40 strokes/round (16 rounds here, regressed)",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2",
+      "Steady scorer (2.51-stroke round spread): fewer blow-up rounds"
+     ]
+    },
+    {
+     "id": "1003",
+     "name": "Dane Archer",
+     "prob": 0.8940666666666667,
+     "fairOdds": "−844",
+     "draw": "PM/AM",
+     "book": null,
+     "reasons": [
+      "Projected +2.56 strokes/round vs an average tour player, 1st in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "Course history adds +0.68 strokes/round (24 rounds here, regressed)"
+     ]
+    },
+    {
+     "id": "1018",
+     "name": "Sam Archer",
+     "prob": 0.8706,
+     "fairOdds": "−673",
+     "draw": "AM/PM",
+     "book": null,
+     "reasons": [
+      "Projected +1.79 strokes/round vs an average tour player, 7th in the field",
+      "In form: +0.8 strokes/round over the last 12 rounds vs baseline",
+      "AM/PM draw: tee times worth +0.7 strokes vs the field over R1–R2"
+     ]
+    }
+   ]
+  }
+ },
+ "parlays": {
+  "top10": {
+   "label": "Top 10",
+   "mode": "model",
+   "summary": "Every combination of the top 10 likeliest players, priced together inside the simulation. The best 3-leg ticket cashes in 8.6% of simulated tournaments (fair +1058), 9% lower than multiplying the legs, because top 10 legs compete for the same 10 spots. The legs are spread across both halves of the draw, so one bad weather wave can’t sink the whole ticket. Without prices this is the most likely ticket, not a value ranking.",
+   "bySize": {
+    "3": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.08638069357513888,
+       "independent": 0.09526335570822375,
+       "lift": 0.9067567789624057,
+       "fairDecimal": 11.576660925165445,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.48958183788259824,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.44763640740215777,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.43468552238245806,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.07137426534389918,
+       "independent": 0.0797553619698505,
+       "lift": 0.8949149446639139,
+       "fairDecimal": 14.01065209122291,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.48958183788259824,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.44763640740215777,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.363922737372915,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.06919088101240366,
+       "independent": 0.07744790327012034,
+       "lift": 0.8933861097708726,
+       "fairDecimal": 14.452771598915366,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.48958183788259824,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.43468552238245806,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.363922737372915,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "4": {
+     "note": "No 4-leg combination cashes in at least 3% of simulations.",
+     "fallback": false,
+     "parlays": []
+    },
+    "5": {
+     "note": "No 5-leg combination cashes in at least 2% of simulations.",
+     "fallback": false,
+     "parlays": []
+    }
+   }
+  },
+  "top20": {
+   "label": "Top 20",
+   "mode": "model",
+   "summary": "Every combination of the top 20 likeliest players, priced together inside the simulation. The best 4-leg ticket cashes in 15.5% of simulated tournaments (fair +546), 4% lower than multiplying the legs, because top 20 legs compete for the same 20 spots. The legs are spread across both halves of the draw, so one bad weather wave can’t sink the whole ticket. Without prices this is the most likely ticket, not a value ranking.",
+   "bySize": {
+    "3": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.2764241580176861,
+       "independent": 0.2811186867615865,
+       "lift": 0.9833005454102672,
+       "fairDecimal": 3.617628817869161,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.24846185117018585,
+       "independent": 0.255119502558323,
+       "lift": 0.9739037928446292,
+       "fairDecimal": 4.024762736372926,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.5748751371939977,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.24453983549679223,
+       "independent": 0.25024603588185124,
+       "lift": 0.9771976392555002,
+       "fairDecimal": 4.089313293142857,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.5748751371939977,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "4": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.15488318139015506,
+       "independent": 0.16160814361986353,
+       "lift": 0.9583872317379809,
+       "fairDecimal": 6.45647894771074,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.5748751371939977,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.15127282343041717,
+       "independent": 0.15732860786752378,
+       "lift": 0.961508688602865,
+       "fairDecimal": 6.610572721014772,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.5596519024754564,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.13534323570629286,
+       "independent": 0.1416712677780194,
+       "lift": 0.955332989031751,
+       "fairDecimal": 7.388621934309971,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1018",
+         "name": "Sam Archer",
+         "prob": 0.503955355689923,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "5": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.08357692244329996,
+       "independent": 0.09044430503238342,
+       "lift": 0.9240705914360822,
+       "fairDecimal": 11.96502540134111,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.5748751371939977,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.5596519024754564,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.07407705337073897,
+       "independent": 0.08144328950033648,
+       "lift": 0.9095537990325516,
+       "fairDecimal": 13.499457045020746,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.5748751371939977,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1018",
+         "name": "Sam Archer",
+         "prob": 0.503955355689923,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.0738920360711568,
+       "independent": 0.07928659453807836,
+       "lift": 0.9319612792256986,
+       "fairDecimal": 13.533258158389582,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.6871856758783261,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.6457970175246398,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.6334605625962217,
+         "draw": "PM/AM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.5596519024754564,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1018",
+         "name": "Sam Archer",
+         "prob": 0.503955355689923,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "makeCut": {
+   "label": "Make cut",
+   "mode": "model",
+   "summary": "Every combination of the make cut likeliest players, priced together inside the simulation. The best 4-leg ticket cashes in 73.3% of simulated tournaments (fair −275), close to what multiplying the legs gives: these legs are nearly independent. Without prices this is the most likely ticket, not a value ranking.",
+   "bySize": {
+    "3": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.8016,
+       "independent": 0.7995848272000001,
+       "lift": 1.0025202739364836,
+       "fairDecimal": 1.2475049900199602,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.7983333333333333,
+       "independent": 0.7971988753866667,
+       "lift": 1.0014230551267604,
+       "fairDecimal": 1.2526096033402923,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.7854666666666666,
+       "independent": 0.7838494738666667,
+       "lift": 1.002063142036726,
+       "fairDecimal": 1.2731285011033782,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "4": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.7334666666666667,
+       "independent": 0.7302341698541868,
+       "lift": 1.004426657839259,
+       "fairDecimal": 1.3633884748227594,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.7158666666666667,
+       "independent": 0.7148821411719468,
+       "lift": 1.0013771857457592,
+       "fairDecimal": 1.3969081765691935,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.8940666666666667,
+         "draw": "PM/AM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.7135333333333334,
+       "independent": 0.7127489411873724,
+       "lift": 1.0011005167466882,
+       "fairDecimal": 1.4014762216201064,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.8940666666666667,
+         "draw": "PM/AM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "5": {
+     "note": null,
+     "fallback": false,
+     "parlays": [
+      {
+       "joint": 0.6555333333333333,
+       "independent": 0.6528780301276332,
+       "lift": 1.0040670739145272,
+       "fairDecimal": 1.5254754398454187,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1003",
+         "name": "Dane Archer",
+         "prob": 0.8940666666666667,
+         "draw": "PM/AM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.6401333333333333,
+       "independent": 0.6357418682750551,
+       "lift": 1.006907622853586,
+       "fairDecimal": 1.5621745469693813,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1018",
+         "name": "Sam Archer",
+         "prob": 0.8706,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.6378,
+       "independent": 0.6350603163831912,
+       "lift": 1.004314052612218,
+       "fairDecimal": 1.5678896205707118,
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "1002",
+         "name": "Cole Archer",
+         "prob": 0.937,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1006",
+         "name": "Gabe Archer",
+         "prob": 0.9316,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1001",
+         "name": "Ben Archer",
+         "prob": 0.916,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1014",
+         "name": "Owen Archer",
+         "prob": 0.9132666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        },
+        {
+         "id": "1013",
+         "name": "Nate Archer",
+         "prob": 0.8696666666666667,
+         "draw": "AM/PM",
+         "dec": null
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "generatedAt": "2026-12-20T03:35:51.341Z"
+}

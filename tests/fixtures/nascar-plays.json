@@ -1,0 +1,972 @@
+{
+ "race": {
+  "id": "5112",
+  "name": "Phoenix 300 (synthetic)",
+  "state": "pre"
+ },
+ "minEv": 0.03,
+ "matchups": {
+  "mode": "model",
+  "summary": "Pairs a book would plausibly offer (drivers side by side on all-track rating) where this track type splits them most. Gage Kemper finishes ahead of Lane Landry in 63% of simulations.",
+  "items": [
+   {
+    "id": "4026",
+    "opp": "4031",
+    "name": "Gage Kemper",
+    "oppName": "Lane Landry",
+    "prob": 0.6311333333333333,
+    "fairOdds": "−171",
+    "book": null,
+    "reasons": [
+     "Faster on short / flat tracks (−0.59 vs −0.69)",
+     "Starts 12th vs 32nd",
+     "Practice 16th vs 37th",
+     "Average simulated finish 22.8 vs 26.7"
+    ]
+   },
+   {
+    "id": "4002",
+    "opp": "4003",
+    "name": "Cal Baxter",
+    "oppName": "Dax Baxter",
+    "prob": 0.601,
+    "fairOdds": "−151",
+    "book": null,
+    "reasons": [
+     "Faster on short / flat tracks (+1.12 vs +1.06)",
+     "Starts 1st vs 6th",
+     "Practice 4th vs 13th",
+     "DNF risk 6% vs 3%",
+     "Average simulated finish 9.1 vs 11"
+    ]
+   },
+   {
+    "id": "4001",
+    "opp": "4002",
+    "name": "Bo Baxter",
+    "oppName": "Cal Baxter",
+    "prob": 0.5915333333333334,
+    "fairOdds": "−145",
+    "book": null,
+    "reasons": [
+     "Faster on short / flat tracks (+1.33 vs +1.12)",
+     "Starts 3rd vs 1st",
+     "Practice 1st vs 4th",
+     "Average simulated finish 6.7 vs 9.1"
+    ]
+   },
+   {
+    "id": "4000",
+    "opp": "4004",
+    "name": "Ace Baxter",
+    "oppName": "Eli Colby",
+    "prob": 0.5818666666666666,
+    "fairOdds": "−139",
+    "book": null,
+    "reasons": [
+     "Even on short / flat tracks (+1.46 vs +1.45)",
+     "Starts 2nd vs 4th",
+     "Practice 2nd vs 3rd",
+     "Average simulated finish 6.7 vs 8.4"
+    ]
+   },
+   {
+    "id": "4026",
+    "opp": "4028",
+    "name": "Gage Kemper",
+    "oppName": "Ike Landry",
+    "prob": 0.5814,
+    "fairOdds": "−139",
+    "book": null,
+    "reasons": [
+     "Faster on short / flat tracks (−0.59 vs −0.62)",
+     "Starts 12th vs 34th",
+     "Practice 16th vs 35th",
+     "Average simulated finish 22.8 vs 25.3"
+    ]
+   },
+   {
+    "id": "4022",
+    "opp": "4028",
+    "name": "Cal Hollis",
+    "oppName": "Ike Landry",
+    "prob": 0.5804,
+    "fairOdds": "−138",
+    "book": null,
+    "reasons": [
+     "Faster on short / flat tracks (−0.53 vs −0.62)",
+     "Starts 14th vs 34th",
+     "Practice 20th vs 35th",
+     "Average simulated finish 22.9 vs 25.3"
+    ]
+   }
+  ],
+  "all": []
+ },
+ "finishing": {
+  "win": {
+   "label": "Win",
+   "mode": "model",
+   "summary": "The model's strongest win candidates: 12.4% on average vs 0.8% for the rest of the field. Paste prices on the Matchups tab to rank by value instead.",
+   "items": [
+    {
+     "id": "4000",
+     "name": "Ace Baxter",
+     "car": "5",
+     "prob": 0.2212,
+     "fairOdds": "+352",
+     "book": null,
+     "reasons": [
+      "Rated 1st of 38 on short / flat tracks (+1.46), 1st on all tracks",
+      "Starts 2nd (180.760 mph)",
+      "2nd in practice",
+      "Here: averaged 5.0 over the last 2 races",
+      "Leads at least one lap in 45% of simulations"
+     ]
+    },
+    {
+     "id": "4001",
+     "name": "Bo Baxter",
+     "car": "9",
+     "prob": 0.188,
+     "fairOdds": "+432",
+     "book": null,
+     "reasons": [
+      "Rated 3rd of 38 on short / flat tracks (+1.33), 3rd on all tracks",
+      "Starts 3rd (180.640 mph)",
+      "1st in practice",
+      "Here: averaged 5.0 over the last 2 races",
+      "Leads at least one lap in 41% of simulations"
+     ]
+    },
+    {
+     "id": "4004",
+     "name": "Eli Colby",
+     "car": "20",
+     "prob": 0.13533333333333333,
+     "fairOdds": "+639",
+     "book": null,
+     "reasons": [
+      "Rated 2nd of 38 on short / flat tracks (+1.45), 2nd on all tracks",
+      "Starts 4th (180.520 mph)",
+      "3rd in practice",
+      "Here: averaged 22.0 over the last 2 races",
+      "Leads at least one lap in 34% of simulations"
+     ]
+    },
+    {
+     "id": "4002",
+     "name": "Cal Baxter",
+     "car": "11",
+     "prob": 0.11233333333333333,
+     "fairOdds": "+790",
+     "book": null,
+     "reasons": [
+      "Rated 4th of 38 on short / flat tracks (+1.12), 4th on all tracks",
+      "Starts 1st (180.880 mph)",
+      "4th in practice",
+      "Here: averaged 7.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4003",
+     "name": "Dax Baxter",
+     "car": "12",
+     "prob": 0.049133333333333334,
+     "fairOdds": "+1935",
+     "book": null,
+     "reasons": [
+      "Rated 5th of 38 on short / flat tracks (+1.06), 5th on all tracks",
+      "Starts 6th (180.280 mph)",
+      "13th in practice",
+      "Here: averaged 11.5 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4005",
+     "name": "Fritz Colby",
+     "car": "24",
+     "prob": 0.0386,
+     "fairOdds": "+2491",
+     "book": null,
+     "reasons": [
+      "Rated 7th of 38 on short / flat tracks (+0.89), 6th on all tracks",
+      "Starts 8th (180.040 mph)",
+      "7th in practice",
+      "Here: averaged 14.0 over the last 2 races"
+     ]
+    }
+   ]
+  },
+  "top3": {
+   "label": "Top 3",
+   "mode": "model",
+   "summary": "The model's strongest top 3 candidates: 31.5% on average vs 3.5% for the rest of the field. Paste prices on the Matchups tab to rank by value instead.",
+   "items": [
+    {
+     "id": "4000",
+     "name": "Ace Baxter",
+     "car": "5",
+     "prob": 0.47486666666666666,
+     "fairOdds": "+111",
+     "book": null,
+     "reasons": [
+      "Rated 1st of 38 on short / flat tracks (+1.46), 1st on all tracks",
+      "Starts 2nd (180.760 mph)",
+      "2nd in practice",
+      "Here: averaged 5.0 over the last 2 races",
+      "Leads at least one lap in 45% of simulations"
+     ]
+    },
+    {
+     "id": "4001",
+     "name": "Bo Baxter",
+     "car": "9",
+     "prob": 0.43806666666666666,
+     "fairOdds": "+128",
+     "book": null,
+     "reasons": [
+      "Rated 3rd of 38 on short / flat tracks (+1.33), 3rd on all tracks",
+      "Starts 3rd (180.640 mph)",
+      "1st in practice",
+      "Here: averaged 5.0 over the last 2 races",
+      "Leads at least one lap in 41% of simulations"
+     ]
+    },
+    {
+     "id": "4004",
+     "name": "Eli Colby",
+     "car": "20",
+     "prob": 0.35533333333333333,
+     "fairOdds": "+181",
+     "book": null,
+     "reasons": [
+      "Rated 2nd of 38 on short / flat tracks (+1.45), 2nd on all tracks",
+      "Starts 4th (180.520 mph)",
+      "3rd in practice",
+      "Here: averaged 22.0 over the last 2 races",
+      "Leads at least one lap in 34% of simulations"
+     ]
+    },
+    {
+     "id": "4002",
+     "name": "Cal Baxter",
+     "car": "11",
+     "prob": 0.31066666666666665,
+     "fairOdds": "+222",
+     "book": null,
+     "reasons": [
+      "Rated 4th of 38 on short / flat tracks (+1.12), 4th on all tracks",
+      "Starts 1st (180.880 mph)",
+      "4th in practice",
+      "Here: averaged 7.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4003",
+     "name": "Dax Baxter",
+     "car": "12",
+     "prob": 0.17173333333333332,
+     "fairOdds": "+482",
+     "book": null,
+     "reasons": [
+      "Rated 5th of 38 on short / flat tracks (+1.06), 5th on all tracks",
+      "Starts 6th (180.280 mph)",
+      "13th in practice",
+      "Here: averaged 11.5 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4005",
+     "name": "Fritz Colby",
+     "car": "24",
+     "prob": 0.14133333333333334,
+     "fairOdds": "+608",
+     "book": null,
+     "reasons": [
+      "Rated 7th of 38 on short / flat tracks (+0.89), 6th on all tracks",
+      "Starts 8th (180.040 mph)",
+      "7th in practice",
+      "Here: averaged 14.0 over the last 2 races"
+     ]
+    }
+   ]
+  },
+  "top5": {
+   "label": "Top 5",
+   "mode": "model",
+   "summary": "The model's strongest top 5 candidates: 46.0% on average vs 7.0% for the rest of the field. Paste prices on the Matchups tab to rank by value instead.",
+   "items": [
+    {
+     "id": "4000",
+     "name": "Ace Baxter",
+     "car": "5",
+     "prob": 0.6224666666666666,
+     "fairOdds": "−165",
+     "book": null,
+     "reasons": [
+      "Rated 1st of 38 on short / flat tracks (+1.46), 1st on all tracks",
+      "Starts 2nd (180.760 mph)",
+      "2nd in practice",
+      "Here: averaged 5.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4001",
+     "name": "Bo Baxter",
+     "car": "9",
+     "prob": 0.5959333333333333,
+     "fairOdds": "−147",
+     "book": null,
+     "reasons": [
+      "Rated 3rd of 38 on short / flat tracks (+1.33), 3rd on all tracks",
+      "Starts 3rd (180.640 mph)",
+      "1st in practice",
+      "Here: averaged 5.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4004",
+     "name": "Eli Colby",
+     "car": "20",
+     "prob": 0.5127333333333334,
+     "fairOdds": "−105",
+     "book": null,
+     "reasons": [
+      "Rated 2nd of 38 on short / flat tracks (+1.45), 2nd on all tracks",
+      "Starts 4th (180.520 mph)",
+      "3rd in practice",
+      "Here: averaged 22.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4002",
+     "name": "Cal Baxter",
+     "car": "11",
+     "prob": 0.4669333333333333,
+     "fairOdds": "+114",
+     "book": null,
+     "reasons": [
+      "Rated 4th of 38 on short / flat tracks (+1.12), 4th on all tracks",
+      "Starts 1st (180.880 mph)",
+      "4th in practice",
+      "Here: averaged 7.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4003",
+     "name": "Dax Baxter",
+     "car": "12",
+     "prob": 0.30366666666666664,
+     "fairOdds": "+229",
+     "book": null,
+     "reasons": [
+      "Rated 5th of 38 on short / flat tracks (+1.06), 5th on all tracks",
+      "Starts 6th (180.280 mph)",
+      "13th in practice",
+      "Here: averaged 11.5 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4007",
+     "name": "Hal Colby",
+     "car": "22",
+     "prob": 0.2567333333333333,
+     "fairOdds": "+290",
+     "book": null,
+     "reasons": [
+      "Rated 6th of 38 on short / flat tracks (+0.91), 7th on all tracks",
+      "Starts 13th (179.440 mph)",
+      "5th in practice",
+      "Here: averaged 8.0 over the last 2 races"
+     ]
+    }
+   ]
+  },
+  "top10": {
+   "label": "Top 10",
+   "mode": "model",
+   "summary": "The model's strongest top 10 candidates: 69.8% on average vs 18.2% for the rest of the field. Paste prices on the Matchups tab to rank by value instead.",
+   "items": [
+    {
+     "id": "4000",
+     "name": "Ace Baxter",
+     "car": "5",
+     "prob": 0.8260666666666666,
+     "fairOdds": "−475",
+     "book": null,
+     "reasons": [
+      "Rated 1st of 38 on short / flat tracks (+1.46), 1st on all tracks",
+      "Starts 2nd (180.760 mph)",
+      "2nd in practice",
+      "Here: averaged 5.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4001",
+     "name": "Bo Baxter",
+     "car": "9",
+     "prob": 0.8162666666666667,
+     "fairOdds": "−444",
+     "book": null,
+     "reasons": [
+      "Rated 3rd of 38 on short / flat tracks (+1.33), 3rd on all tracks",
+      "Starts 3rd (180.640 mph)",
+      "1st in practice",
+      "Here: averaged 5.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4004",
+     "name": "Eli Colby",
+     "car": "20",
+     "prob": 0.7456,
+     "fairOdds": "−293",
+     "book": null,
+     "reasons": [
+      "Rated 2nd of 38 on short / flat tracks (+1.45), 2nd on all tracks",
+      "Starts 4th (180.520 mph)",
+      "3rd in practice",
+      "Here: averaged 22.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4002",
+     "name": "Cal Baxter",
+     "car": "11",
+     "prob": 0.7090666666666666,
+     "fairOdds": "−244",
+     "book": null,
+     "reasons": [
+      "Rated 4th of 38 on short / flat tracks (+1.12), 4th on all tracks",
+      "Starts 1st (180.880 mph)",
+      "4th in practice",
+      "Here: averaged 7.0 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4003",
+     "name": "Dax Baxter",
+     "car": "12",
+     "prob": 0.5764666666666667,
+     "fairOdds": "−136",
+     "book": null,
+     "reasons": [
+      "Rated 5th of 38 on short / flat tracks (+1.06), 5th on all tracks",
+      "Starts 6th (180.280 mph)",
+      "13th in practice",
+      "Here: averaged 11.5 over the last 2 races"
+     ]
+    },
+    {
+     "id": "4007",
+     "name": "Hal Colby",
+     "car": "22",
+     "prob": 0.5151333333333333,
+     "fairOdds": "−106",
+     "book": null,
+     "reasons": [
+      "Rated 6th of 38 on short / flat tracks (+0.91), 7th on all tracks",
+      "Starts 13th (179.440 mph)",
+      "5th in practice",
+      "Here: averaged 8.0 over the last 2 races"
+     ]
+    }
+   ]
+  }
+ },
+ "parlays": {
+  "top3": {
+   "label": "Top 3",
+   "mode": "model",
+   "summary": "No top 3 ticket clears the bar.",
+   "bySize": {
+    "3": {
+     "note": "No 3-leg ticket cashes in at least 5% of simulations.",
+     "parlays": []
+    },
+    "4": {
+     "note": "No 4-leg ticket cashes in at least 3% of simulations.",
+     "parlays": []
+    },
+    "5": {
+     "note": "No 5-leg ticket cashes in at least 2% of simulations.",
+     "parlays": []
+    }
+   }
+  },
+  "top5": {
+   "label": "Top 5",
+   "mode": "model",
+   "summary": "The likeliest top 5 combinations, priced together inside the simulation. The best 4-leg ticket hits in 5.4% of runs (fair +1754), 39% lower than multiplying the legs, because top 5 legs compete for the same spots. Without prices this is the most likely ticket, not a value ranking.",
+   "bySize": {
+    "3": {
+     "note": null,
+     "parlays": [
+      {
+       "joint": 0.15866666666666668,
+       "independent": 0.19019773040385185,
+       "lift": 0.8342195584025401,
+       "fairOdds": "+530",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.6224666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.5959333333333333,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.5127333333333334,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.14086666666666667,
+       "independent": 0.17320828289540738,
+       "lift": 0.8132790436571077,
+       "fairOdds": "+610",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.6224666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.5959333333333333,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.4669333333333333,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.11753333333333334,
+       "independent": 0.14902616665718518,
+       "lift": 0.7886758142528291,
+       "fairOdds": "+751",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.6224666666666666,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.5127333333333334,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.4669333333333333,
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "4": {
+     "note": null,
+     "parlays": [
+      {
+       "joint": 0.05393333333333333,
+       "independent": 0.08880966024990522,
+       "lift": 0.6072912922036642,
+       "fairOdds": "+1754",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.6224666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.5959333333333333,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.5127333333333334,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.4669333333333333,
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "5": {
+     "note": "No 5-leg ticket cashes in at least 2% of simulations.",
+     "parlays": []
+    }
+   }
+  },
+  "top10": {
+   "label": "Top 10",
+   "mode": "model",
+   "summary": "The likeliest top 10 combinations, priced together inside the simulation. The best 4-leg ticket hits in 33.2% of runs (fair +201), 7% lower than multiplying the legs, because top 10 legs compete for the same spots. Without prices this is the most likely ticket, not a value ranking.",
+   "bySize": {
+    "3": {
+     "note": null,
+     "parlays": [
+      {
+       "joint": 0.4885333333333333,
+       "independent": 0.5027511343217778,
+       "lift": 0.9717200021684197,
+       "fairOdds": "+105",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.4642,
+       "independent": 0.4781170479834074,
+       "lift": 0.9708919645469526,
+       "fairOdds": "+115",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.4192666666666667,
+       "independent": 0.4367250134471111,
+       "lift": 0.9600243946582219,
+       "fairOdds": "+139",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "4": {
+     "note": null,
+     "parlays": [
+      {
+       "joint": 0.3317333333333333,
+       "independent": 0.35648407097642854,
+       "lift": 0.9305698636819827,
+       "fairOdds": "+201",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.26893333333333336,
+       "independent": 0.28981927056536083,
+       "lift": 0.9279346152818461,
+       "fairOdds": "+272",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        },
+        {
+         "id": "4003",
+         "name": "Dax Baxter",
+         "prob": 0.5764666666666667,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.25133333333333335,
+       "independent": 0.2756185409275016,
+       "lift": 0.9118883384534127,
+       "fairOdds": "+298",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        },
+        {
+         "id": "4003",
+         "name": "Dax Baxter",
+         "prob": 0.5764666666666667,
+         "dec": null
+        }
+       ]
+      }
+     ]
+    },
+    "5": {
+     "note": null,
+     "parlays": [
+      {
+       "joint": 0.17593333333333333,
+       "independent": 0.2055011841155452,
+       "lift": 0.8561183435050815,
+       "fairOdds": "+468",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        },
+        {
+         "id": "4003",
+         "name": "Dax Baxter",
+         "prob": 0.5764666666666667,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.15626666666666666,
+       "independent": 0.1836368277623242,
+       "lift": 0.8509549449902176,
+       "fairOdds": "+540",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        },
+        {
+         "id": "4007",
+         "name": "Hal Colby",
+         "prob": 0.5151333333333333,
+         "dec": null
+        }
+       ]
+      },
+      {
+       "joint": 0.1484,
+       "independent": 0.17926395649168003,
+       "lift": 0.8278295475805116,
+       "fairOdds": "+574",
+       "bookDecimal": null,
+       "ev": null,
+       "legs": [
+        {
+         "id": "4000",
+         "name": "Ace Baxter",
+         "prob": 0.8260666666666666,
+         "dec": null
+        },
+        {
+         "id": "4001",
+         "name": "Bo Baxter",
+         "prob": 0.8162666666666667,
+         "dec": null
+        },
+        {
+         "id": "4004",
+         "name": "Eli Colby",
+         "prob": 0.7456,
+         "dec": null
+        },
+        {
+         "id": "4002",
+         "name": "Cal Baxter",
+         "prob": 0.7090666666666666,
+         "dec": null
+        },
+        {
+         "id": "4005",
+         "name": "Fritz Colby",
+         "prob": 0.5028666666666667,
+         "dec": null
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "priced": 0,
+ "generatedAt": "2026-12-20T03:35:47.288Z",
+ "book": {
+  "matched": 0,
+  "skipped": []
+ }
+}

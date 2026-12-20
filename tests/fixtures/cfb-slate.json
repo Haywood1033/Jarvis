@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-19",
+ "season": 2026,
+ "generatedAt": "2026-12-20T03:35:51.397Z",
+ "games": [],
+ "best": null,
+ "parlays": [
+  {
+   "legs": 3,
+   "available": false
+  },
+  {
+   "legs": 4,
+   "available": false
+  },
+  {
+   "legs": 5,
+   "available": false
+  }
+ ],
+ "sharp": [],
+ "board": [],
+ "risks": [],
+ "lock": {
+  "state": "off"
+ },
+ "signals": [
+  {
+   "key": "power",
+   "icon": "🏆",
+   "label": "Power gap"
+  },
+  {
+   "key": "home",
+   "icon": "🏟",
+   "label": "Home field"
+  },
+  {
+   "key": "offense",
+   "icon": "⚔️",
+   "label": "Offense edge"
+  },
+  {
+   "key": "defense",
+   "icon": "🛡",
+   "label": "Defense edge"
+  },
+  {
+   "key": "form",
+   "icon": "🔥",
+   "label": "Form"
+  },
+  {
+   "key": "rest",
+   "icon": "😴",
+   "label": "Rest edge"
+  },
+  {
+   "key": "travel",
+   "icon": "✈️",
+   "label": "Travel edge"
+  },
+  {
+   "key": "clean",
+   "icon": "🌤",
+   "label": "Clean conditions"
+  }
+ ],
+ "tiers": [
+  {
+   "name": "Elite",
+   "min": 6
+  },
+  {
+   "name": "All-Star",
+   "min": 5
+  },
+  {
+   "name": "Value",
+   "min": 4
+  }
+ ],
+ "league": {
+  "pointsPerTeam": 25.4,
+  "homeField": 3.1,
+  "gamesRated": 108
+ }
+}

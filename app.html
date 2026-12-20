@@ -120,7 +120,7 @@ let current = null;
 
 function lockPill(l) {
   if (!l) return '';
-  const m = { locked: ['pos', 'Locked'], unconfirmed: ['warn', 'Unconfirmed'], draft: ['warn', 'Draft'], none: ['', 'Not run yet'], live: ['info', 'Live numbers, no analyst'] }[l.state] || ['', l.state];
+  const m = { locked: ['pos', 'Locked'], unconfirmed: ['warn', 'Unconfirmed'], draft: ['warn', 'Draft'], none: ['', 'Not run yet'], live: ['info', 'Live numbers, not saved'] }[l.state] || ['', l.state];
   return `<span class="pill ${m[0]}" title="${esc(l.note || (l.savedAt ? 'Saved ' + new Date(l.savedAt).toLocaleString() : ''))}">${m[1]}</span>`;
 }
 
@@ -169,7 +169,7 @@ function render(b) {
   $('#date').textContent = b.date ? new Date(b.date + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' }) : '';
   $('#lock').innerHTML = lockPill(b.lock);
   if (b.empty || !b.board) {
-    $('#out').innerHTML = `<div class="card"><p class="headline">No brief yet for this day.</p><p class="summary">${esc(b.note || 'The analyst runs every morning. Press Run now (needs your Jarvis key) or Live numbers to see the board without the analyst.')}</p></div>`;
+    $('#out').innerHTML = `<div class="card"><p class="headline">No brief yet for this day.</p><p class="summary">${esc(b.note || 'The brief is written every morning. Press Live numbers to see today\'s board now, or Run now (needs your Jarvis key) to write and lock it.')}</p></div>`;
     return;
   }
   const br = bankroll() || b.bankroll, a = b.analysis, bd = b.board, t = bd.totals;
@@ -177,7 +177,7 @@ function render(b) {
   const html = [];
   // Executive summary
   html.push(`<section class="card"><h2>Executive summary</h2>
-    ${a ? `<p class="headline">${esc(a.headline)}</p><p class="summary">${esc(a.executive_summary)}</p>` : `<p class="headline">${kept.length ? `${kept.length} bet${kept.length > 1 ? 's' : ''} clear the bar on the numbers.` : 'Nothing clears the bar today.'}</p><p class="summary">${esc(b.analyst && b.analyst.error ? 'The analyst did not run: ' + b.analyst.error : 'Numbers only: the analyst has not reviewed this board.')}</p>`}
+    ${a ? `<p class="headline">${esc(a.headline)}</p><p class="summary">${esc(a.executive_summary)}</p>` : `<p class="headline">${kept.length ? `${kept.length} bet${kept.length > 1 ? 's' : ''} clear the bar on the numbers.` : 'Nothing clears the bar today.'}</p><p class="summary">Numbers only.</p>`}
     <div class="kpis">
       <div class="kpi"><div class="v">${kept.length}</div><div class="l">Bets${t.vetoed ? ` (${t.vetoed} vetoed)` : ''}</div></div>
       <div class="kpi"><div class="v">${money((t.exposure || 0) * br)}</div><div class="l">Total risk · ${pct(t.exposure, 1)} of ${money(br)}</div></div>
@@ -229,7 +229,7 @@ $('#bankroll').addEventListener('change', e => { const v = Number(e.target.value
 $('#run').addEventListener('click', async () => {
   let key = localStorage.getItem('jarvis.key');
   if (!key) { key = prompt('Jarvis key (JARVIS_KEY in Vercel):'); if (!key) return; localStorage.setItem('jarvis.key', key); }
-  const btn = $('#run'); btn.disabled = true; btn.textContent = 'Scanning and thinking… (1–4 min)';
+  const btn = $('#run'); btn.disabled = true; btn.textContent = 'Scanning… (up to a minute)';
   try { render(await load('/api/brief?run=1', { headers: { 'x-jarvis-key': key } })); }
   catch (e) { if (/key/i.test(e.message)) localStorage.removeItem('jarvis.key'); alert(e.message); }
   finally { btn.disabled = false; btn.textContent = 'Run now'; }
@@ -237,7 +237,7 @@ $('#run').addEventListener('click', async () => {
 
 $('#board').addEventListener('click', async () => {
   const btn = $('#board'); btn.disabled = true; btn.textContent = 'Scanning…';
-  try { const s = await load('/api/scan'); render({ date: new Date().toISOString().slice(0, 10), bankroll: s.board.totals.bankroll, apps: s.apps, board: s.board, analysis: null, analyst: { ok: false }, pipeline: [], lock: { state: 'live' } }); }
+  try { const s = await load('/api/scan'); render({ date: new Date().toISOString().slice(0, 10), bankroll: s.board.totals.bankroll, apps: s.apps, board: s.board, analysis: s.analysis || null, analyst: { ok: true, writtenBy: 'rules' }, pipeline: [], lock: { state: 'live' } }); }
   catch (e) { alert(e.message); }
   finally { btn.disabled = false; btn.textContent = 'Live numbers'; }
 });
@@ -321,7 +321,7 @@ function renderRecord(data) {
     ${b.needsSettling ? `<p class="luck"><span class="pill warn">${b.needsSettling} to settle</span> finished but can't be graded automatically: mark them below.</p>` : ''}
     <p class="s" style="color:var(--ink-3);font-size:12.5px;margin:10px 0 0">1u = 1% of bankroll. ${b.pending ? `${b.pending} bet${b.pending > 1 ? 's' : ''} still to play.` : ''}</p>
   </section>
-  <section class="card"><h2>Running profit</h2>${lineChart(r.curve)}${groupTable(r.bySport, 'By sport')}${groupTable(r.byConviction, 'By analyst conviction')}</section>
+  <section class="card"><h2>Running profit</h2>${lineChart(r.curve)}${groupTable(r.bySport, 'By sport')}${groupTable(r.byConviction, 'By conviction')}</section>
   <section class="card"><h2>The plays Jarvis didn't stake</h2>
     <p class="summary" style="font-size:14px">Price checks: ${r.checks.won}-${r.checks.lost}, hit ${pct(r.checks.hitRate)} vs ${pct(r.checks.believed)} believed${r.checks.paperN ? `; at the minimum prices Jarvis asked for they'd be ${r.checks.paperUnits >= 0 ? '+' : '−'}${Math.abs(r.checks.paperUnits).toFixed(2)} units on ${r.checks.paperN} one-unit bets (hypothetical)` : ''}.<br>
     Watchlist leans: ${r.leans.won}-${r.leans.lost}, hit ${pct(r.leans.hitRate)} vs ${pct(r.leans.believed)} believed.</p></section>

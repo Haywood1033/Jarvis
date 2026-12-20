@@ -1,8 +1,10 @@
 # Jarvis
 
 One page, every morning: what the seven prob apps like today, which of those plays are actually
-worth money at today's prices, how much to stake, and why. The analyst's reasoning is shown in
-full.
+worth money at today's prices, how much to stake, and why. The reasoning is shown in full.
+
+**Jarvis costs nothing to run.** The write-up is produced by fixed rules from the numbers, with no
+paid AI calls. An optional AI analyst exists in the code but is switched off (see the end).
 
 ## How it decides
 
@@ -14,8 +16,9 @@ full.
    Model-only: a watchlist lean with the price it would need, never staked.
 4. **Size.** Quarter Kelly, at most 2% of bankroll a bet (0.75% for +500 or longer), 8% a day,
    2 bets per game, 8 bets total.
-5. **Review.** The analyst reads the board, writes the thought process and executive summary,
-   and may veto any bet. It can't add bets or raise stakes.
+5. **Write-up.** Rules turn the board into the headline, executive summary, thought process,
+   a conviction on each bet (high: 8%+ value from a proven app; medium: 5%+; else low), the
+   watchlist and the risk notes. Every bet that cleared the bar is kept.
 6. **Lock.** The day's brief is saved once and never changes.
 
 ## The record
@@ -35,14 +38,19 @@ New Vercel project from this repo, then these environment variables:
 
 | Variable | What |
 |---|---|
-| `ANTHROPIC_API_KEY` | API key for the analyst |
-| `ANALYST_MODEL` | the analyst's model id |
 | `JARVIS_KEY` | any long random string: the "Run now" password |
 | `CRON_SECRET` | any long random string: lets the daily cron run |
 | `DATABASE_URL` | Postgres (the same Supabase works; table `jarvis_briefs`) |
 | `BANKROLL` | default bankroll in dollars (the page can override it) |
 | `NHLPROB_URL`, `NFLPROB_URL`, `CFBPROB_URL`, `UFCPROB_URL`, `HRPROB_URL`, `GOLFPROB_URL`, `NASCARPROB_URL` | each app's live address, if not the default `<name>.vercel.app` |
 
-`/api/scan` (no analyst, no cost) is the quickest check that every app answers.
+`/api/scan` is the quickest check that every app answers.
+
+## The optional AI analyst (off; costs money)
+
+`lib/brain.js` can have an AI model write the brief instead of the rules, and veto bets it
+doesn't trust. Each run is a paid API call (roughly 10–35 cents). It stays off unless all three
+are set: `ANALYST=on`, `ANALYST_MODEL` (the model id) and `ANTHROPIC_API_KEY`. Leave them unset
+and nothing is ever billed.
 
 Probabilities, not promises. Bet only what you can afford to lose, where it's legal.

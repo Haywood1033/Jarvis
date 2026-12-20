@@ -2,8 +2,9 @@
 
 The desk above the seven prob apps (cfbprob, golfprob, hrprob, nascarprob, nflprob, nhlprob,
 ufcprob). Every morning it scans each app's plays and live record, prices every single bet,
-discounts each app's edge by how much graded record it has, sizes stakes, and has an analyst
-model write the thought process, the verdict on each bet and an executive summary. Same stack and
+discounts each app's edge by how much graded record it has, sizes stakes, and writes the
+thought process, a verdict on each bet and an executive summary by fixed rules (free). An AI
+analyst can take over the write-up, but it costs money and is off. Same stack and
 design kit as the siblings.
 
 ## Layout
@@ -15,10 +16,15 @@ design kit as the siblings.
 - `lib/rank.js`: the money logic (deterministic): trust weight n/(n+K) per app, adjusted chance
   = market + w × (model − market), classes bet / price-check / lean / pass, quarter Kelly with
   caps (2% a bet, 0.75% at +500 or longer, 8% a day, 2 per event, 8 bets). `CFG` holds every bar.
-- `lib/brain.js`: one structured-output call to the analyst (model id in `ANALYST_MODEL`,
+- `lib/writeup.js`: the default, free write-up, in the analyst's output shape: headline,
+  summary, steps, a conviction per bet by rule (high = 8%+ EV and trust ≥ 40%, medium = 5%+,
+  else low), watchlist, risk notes. Never vetoes.
+- `lib/brain.js`: OFF by default (costs money). Runs only with `ANALYST=on` plus `ANALYST_MODEL`
+  and `ANTHROPIC_API_KEY`. One structured-output call to the analyst (model id in `ANALYST_MODEL`,
   adaptive thinking with a summarized trace). It may veto a bet; it can't add one or change a
   stake. Unknown ids are dropped (`applyVerdicts`).
-- `lib/brief.js`: scan → rank → analyst → write-once lock (`jarvis_briefs`).
+- `lib/brief.js`: scan → rank → write-up (rules, or the analyst if switched on) → write-once
+  lock (`jarvis_briefs`). An analyst that is on but fails gives an unlocked draft.
 - `lib/grade.js`: settles one play from real results via its `ref` (set by each adapter): NHL
   from the NHL API box score (goal, 2+ goals, shots, saves, moneyline, puck line, total; a
   scratched player or a backup goalie who never played is void), UFC from ufcprob's own
@@ -31,7 +37,7 @@ design kit as the siblings.
   and recording only the price taken leaves the result to the grader. The "luck band" is the
   expected profit ± 2 SD at the believed chances.
 - `api/brief.js` (saved brief; `?run=1` with the key builds; the cron builds daily at 15:40 UTC),
-  `api/scan.js` (numbers only, no analyst, free), `api/record.js` (the record; `?grade=1` with
+  `api/scan.js` (live board with the rules write-up, not saved, free), `api/record.js` (the record; `?grade=1` with
   the key or the 11:10 UTC cron grades; POST with the key settles by hand / records the price
   taken). `app.html` is the whole page (Brief and Record tabs).
 - `tests/fixtures/`: responses captured from each sibling's real route handlers over its own
@@ -39,8 +45,9 @@ design kit as the siblings.
 
 ## Rules specific to this app
 
-- Only the cron or a request with `JARVIS_KEY` can start an analyst run (each costs money). The
-  public page reads the saved brief.
+- **Nothing that costs money is on.** The owner hasn't approved paid API calls: don't switch
+  the analyst on or add any paid service without asking. Only the cron or a request with
+  `JARVIS_KEY` can build a brief; the public page reads the saved one.
 - Sizing and the bet/no-bet bar live in code, never in the prompt.
 - A single-sided book price's implied chance still carries the book's margin: treated as the
   market's number on purpose (conservative).

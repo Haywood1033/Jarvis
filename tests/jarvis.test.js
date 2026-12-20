@@ -152,3 +152,37 @@ test('scan end to end: every app over a mocked network, a down app reported not 
     assert.equal(again.find(s => s.app === 'nhl').status, 'ok');
   } finally { global.fetch = realFetch; }
 });
+
+test('free by default: the brief is written by rules and never calls the paid analyst', async () => {
+  const brief = require('../lib/brief'), brain = require('../lib/brain'), writeup = require('../lib/writeup');
+  const saved = { ANALYST: process.env.ANALYST, ANALYST_MODEL: process.env.ANALYST_MODEL, ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY };
+  // Even with a key and a model set, the analyst stays off without ANALYST=on.
+  process.env.ANALYST_MODEL = 'some-model'; process.env.ANTHROPIC_API_KEY = 'dummy'; delete process.env.ANALYST;
+  assert.equal(brief.analystOn(), false);
+  const realThink = brain.think, realFetch = global.fetch;
+  let paid = 0;
+  brain.think = async () => { paid++; throw new Error('should not be called'); };
+  global.fetch = async () => new Response('down', { status: 503 });
+  try {
+    const b = await brief.buildBrief({ only: ['ufc'] });
+    assert.equal(paid, 0);
+    assert.equal(b.analyst.writtenBy, 'rules');
+    assert.equal(b.analyst.ok, true, 'a rules brief is complete, so it can lock');
+    assert.ok(b.analysis.headline && b.analysis.executive_summary && b.analysis.bottom_line);
+  } finally {
+    brain.think = realThink; global.fetch = realFetch;
+    for (const [k, v] of Object.entries(saved)) (v === undefined ? delete process.env[k] : (process.env[k] = v));
+  }
+  // The rules keep every bet and give each a conviction.
+  const play = (id, p) => C({ id, title: id, sub: id, modelProb: p, market: { prob: 0.5, source: 'book', price: { dec: 2, american: '+100' } } });
+  const board = rank([{ app: 'ufc', sport: 'UFC', record: { n: 5000 }, plays: [play('a', 0.7), play('b', 0.6)] }]);
+  const scans = [{ app: 'ufc', label: 'ufcprob', sport: 'UFC', status: 'ok', plays: [1, 2] }];
+  const a = writeup.write(board, scans), out = applyVerdicts(board, a);
+  assert.equal(out.totals.vetoed, 0);
+  assert.equal(out.totals.bets, board.bets.length);
+  for (const v of a.verdicts) assert.ok(['high', 'medium', 'low'].includes(v.conviction));
+  assert.match(a.headline, /bet/);
+  const quiet = writeup.write(rank([{ app: 'ufc', sport: 'UFC', record: { n: 0 }, plays: [] }]), [{ ...scans[0], status: 'empty', plays: [] }]);
+  assert.match(quiet.headline, /Quiet day/);
+  assert.equal(quiet.bottom_line, 'Bet nothing today.');
+});
